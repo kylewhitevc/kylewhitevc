@@ -20,7 +20,7 @@
 </p>
 
 <div align="center">
-  <h3><b>$2B</b> <sub>in acquisitions</sub> &nbsp;·&nbsp; <b>2</b> <sub>exits</sub> &nbsp;·&nbsp; <b>$125M</b> <sub>follow-on raised</sub> &nbsp;·&nbsp; <b>60</b> <sub>investments</sub></h3>
+  <h3><b>$2B</b>&nbsp;<sub>in&nbsp;acquisitions</sub>&nbsp;· <b>2</b>&nbsp;<sub>exits</sub>&nbsp;· <b>$125M</b>&nbsp;<sub>follow-on&nbsp;raised</sub>&nbsp;· <b>60</b>&nbsp;<sub>investments</sub></h3>
 </div>
 
 ---
