@@ -106,12 +106,12 @@ Public repos first. The operating models behind these brands — supplier sheets
 
 ## Speaking
 
-For founders, LPs, and conference stages:
+For founders, LPs, and industrial buyers:
 
 - Building an accelerator that founders and VCs both want in on
 - First-time fund managers: what LPs and founders actually check
 - Physical AI and the industrial heartland
-- Crypto and web3 venture after the hype cycle
+- What a plant manager needs before they'll approve a pilot
 
 ## Toolbox
 
