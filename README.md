@@ -1,29 +1,5 @@
-<!--
-  KYLE WHITE — GITHUB PROFILE README
-  This file lives in the repo kylewhitevc/kylewhitevc and renders at the
-  top of github.com/kylewhitevc.
-
-  HOW TO EDIT
-  · Notes like this one are invisible to visitors. Delete any you don't
-    want; nothing breaks.
-  · Everything else is the page. Edit the words, hit Commit, refresh.
-  · The banner is an SVG image in /assets, not text. To change the name,
-    tagline, or colours, edit assets/hero-dark.svg and
-    assets/hero-light.svg, then commit both.
-  · The nav row links jump to headings further down. GitHub builds those
-    links from the heading text, so if you rename a heading, rename the
-    matching link too.
-  · Tables need their separator row (the one full of dashes) or they break.
-
-  NUMBERS TO KEEP CURRENT
-  The four figures under the banner come from your site. When they move,
-  update them here and in the banner's small line (both SVG files).
--->
-
 <p align="center">
   <picture>
-    <!-- Two banners. GitHub shows the ink one to dark-mode visitors and the
-         paper one to light-mode visitors, automatically. -->
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
     <img src="assets/hero-light.svg" width="100%" alt="Kyle White — backing the builders of American industry. Pre-seed and seed in physical AI.">
