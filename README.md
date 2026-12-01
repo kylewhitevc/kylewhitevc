@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <a href="https://kylewhitevc.github.io/rustproof/"><img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-C4703A?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures"></a>
-  <img src="https://img.shields.io/badge/TECHSTARS-2024%20ALL--STAR%20MENTOR-21262D?style=flat-square&labelColor=0B0D0F" alt="Techstars 2024 All-Star Mentor">
-  <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-21262D?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
+  <a href="https://kylewhitevc.github.io/rustproof/"><img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-C9A24A?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures"></a>
+  <img src="https://img.shields.io/badge/TECHSTARS-2024%20ALL--STAR%20MENTOR-1A2026?style=flat-square&labelColor=0B0D0F" alt="Techstars 2024 All-Star Mentor">
+  <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-1A2026?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
 </p>
 
 <div align="center">
@@ -91,7 +91,7 @@ Three builds, all white-label ready. Take the design and the code, put your name
 | **Luxury Direct Booking** | Direct booking pages for premium stays — $1,500 to build, $99 a month to host. | Static site |
 
 <p align="center">
-  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-C4703A?style=for-the-badge&labelColor=0B0D0F" alt="Private index — request verified access"></a>
+  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-C9A24A?style=for-the-badge&labelColor=0B0D0F" alt="Private index — request verified access"></a>
 </p>
 
 ## Speaking
@@ -113,11 +113,11 @@ For founders, LPs, and industrial buyers:
   <img src="https://img.shields.io/badge/-Cloudflare%20D1-0B0D0F?style=flat-square" alt="Cloudflare D1">
 </p>
 <p>
-  <img src="https://img.shields.io/badge/-Agentic%20systems-C4703A?style=flat-square" alt="Agentic systems">
-  <img src="https://img.shields.io/badge/-RAG-C4703A?style=flat-square" alt="Retrieval augmented generation">
-  <img src="https://img.shields.io/badge/-Lean%20Six%20Sigma-C4703A?style=flat-square" alt="Lean Six Sigma">
-  <img src="https://img.shields.io/badge/-M%26A-C4703A?style=flat-square" alt="Mergers and acquisitions">
-  <img src="https://img.shields.io/badge/-Underwriting%20%26%20diligence-C4703A?style=flat-square" alt="Underwriting and diligence">
+  <img src="https://img.shields.io/badge/-Agentic%20systems-C9A24A?style=flat-square" alt="Agentic systems">
+  <img src="https://img.shields.io/badge/-RAG-C9A24A?style=flat-square" alt="Retrieval augmented generation">
+  <img src="https://img.shields.io/badge/-Lean%20Six%20Sigma-C9A24A?style=flat-square" alt="Lean Six Sigma">
+  <img src="https://img.shields.io/badge/-M%26A-C9A24A?style=flat-square" alt="Mergers and acquisitions">
+  <img src="https://img.shields.io/badge/-Underwriting%20%26%20diligence-C9A24A?style=flat-square" alt="Underwriting and diligence">
 </p>
 
 ## Contact
@@ -133,7 +133,7 @@ For founders, LPs, and industrial buyers:
 </p>
 
 <p align="center">
-  <a href="https://kylewhitevc.github.io"><img src="https://img.shields.io/badge/BOOK%20KYLE-Calendar-0B0D0F?style=for-the-badge&labelColor=C4703A" alt="Book Kyle"></a>
+  <a href="https://kylewhitevc.github.io"><img src="https://img.shields.io/badge/BOOK%20KYLE-Calendar-0B0D0F?style=for-the-badge&labelColor=C9A24A" alt="Book Kyle"></a>
 </p>
 
 <p align="center"><sub>Youngstown, Ohio · Rustproof Ventures</sub></p>
