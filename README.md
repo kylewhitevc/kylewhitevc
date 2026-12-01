@@ -20,9 +20,9 @@
   <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-21262D?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
 </p>
 
-| **60** | **$125M** | **$2B** | **2** |
+| **$2B** | **2** | **$125M** | **60** |
 |:---:|:---:|:---:|:---:|
-| investments across the accelerator cohorts | in follow-on funding raised by the portfolio | in acquisitions worked | exits, the latest Interstellar Digital |
+| in acquisitions worked | exits, the latest Interstellar Digital | in follow-on raised by the portfolio | investments across four accelerator cohorts |
 
 ---
 
@@ -36,22 +36,11 @@ Pre-seed and seed, through **[Rustproof Ventures](https://kylewhitevc.github.io/
 
 ## Track record
 
-- **Two exits.** Founded and sold **Interstellar Digital**, a capital advisory firm, in 2023 — and stayed on as an advisor.
-- **Built Cointelegraph's accelerator** from cohort one to cohort four: 60 investments, a 70-partner VC and mentor bench, and $125M in follow-on for the portfolio.
-- **Over $600M raised** for companies as a venture investor, and **over $2B in acquisitions** worked on.
-- **Techstars mentor**, 2024 All-Star · **Top 10 Emerging VC** · **Featured investor**, Venture Forum 2026.
+- **Two exits.** Founded and sold **Interstellar Digital** in 2023, then stayed on as an advisor.
+- **$2B+ in acquisitions** worked, and **$600M+ raised** for portfolio companies.
+- **Built Cointelegraph's accelerator** from cohort one to four: 60 investments, 70 VC partners, $125M in follow-on.
+- **Techstars 2024 All-Star Mentor** · **Top 10 Emerging VC** · **Featured investor**, Venture Forum 2026.
 - **Leads investor relations** at CoreNest Capital.
-- **Interviewed Hester Peirce** for Cointelegraph in 2020 — since named head of the SEC's Crypto Task Force.
-
-## Press
-
-> "When you're in Youngstown, everyone is a Youngstowner and they all want to support one another."
->
-> — **Kyle White**, to WKBN 27, on selling his second company
-
-[Read the WKBN 27 interview →](https://www.wkbn.com/news/local-news/sold-local-business-incubator-client-growing-footprint/)
-
-<sub>Cointelegraph · Techstars · WKBN 27 · Carnegie Mellon · Venture Forum</sub>
 
 ## Credentials
 
