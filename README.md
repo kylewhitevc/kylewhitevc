@@ -91,7 +91,7 @@ Pre-seed and seed, through **[Rustproof Ventures](https://kylewhitevc.github.io/
 
 ## Selected work
 
-Diligence files, fund kits, and internal tooling are private. These are the public ones.
+Public repos first. The diligence files, fund kits, and internal tooling are behind a verified gate.
 
 | Project | What it is | Built with |
 |:---|:---|:---|
@@ -99,6 +99,10 @@ Diligence files, fund kits, and internal tooling are private. These are the publ
 | **[Steel & Soil](https://github.com/kylewhitevc/steel-and-soil)** | A farm venture in the Mahoning Valley. | HTML |
 | **[The Referral Desk](https://github.com/kylewhitevc/thereferraldesk)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
 | **[kylewhitevc.github.io](https://github.com/kylewhitevc/kylewhitevc.github.io)** | The full site: thesis, portfolio, speaking, and press. | HTML |
+
+<p align="center">
+  <a href="https://selected-work-hfbfyk-preview.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-C4703A?style=for-the-badge&labelColor=0B0D0F" alt="Private index — request verified access"></a>
+</p>
 
 ## Speaking
 
