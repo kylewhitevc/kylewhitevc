@@ -1,29 +1,23 @@
 <!--
-  ┌────────────────────────────────────────────────────────────────────────┐
-  │  KYLE WHITE — GITHUB PROFILE README                                    │
-  │  This file lives in the repo `kylewhitevc/kylewhitevc` and renders     │
-  │  at the top of https://github.com/kylewhitevc                          │
-  └────────────────────────────────────────────────────────────────────────┘
+  KYLE WHITE — GITHUB PROFILE README
+  This file lives in the repo kylewhitevc/kylewhitevc and renders at the
+  top of github.com/kylewhitevc.
 
-  HOW TO EDIT THIS FILE  (read once, then you'll never need help again)
-
-  · Anything inside <!-- ... --> is a NOTE FOR YOU. Visitors never see it.
-    Delete any note you don't want; nothing breaks.
+  HOW TO EDIT
+  · Notes like this one are invisible to visitors. Delete any you don't
+    want; nothing breaks.
   · Everything else is the page. Edit the words, hit Commit, refresh.
-  · The banner is an SVG image in /assets — not text. To change the name,
-    tagline, or colours there, edit assets/hero-dark.svg and
+  · The banner is an SVG image in /assets, not text. To change the name,
+    tagline, or colours, edit assets/hero-dark.svg and
     assets/hero-light.svg, then commit both.
-  · The nav row links jump to headings (#what-i-do, #selected-work, ...).
-    GitHub builds those anchors from the heading text. If you rename a
-    heading, rename the matching link too or the jump goes nowhere.
-  · Markdown tables need the |---| separator row or they won't render.
+  · The nav row links jump to headings further down. GitHub builds those
+    links from the heading text, so if you rename a heading, rename the
+    matching link too.
+  · Tables need their separator row (the one full of dashes) or they break.
 
-  WHERE TO ADD THE THINGS I COULDN'T KNOW
-  · Social links: no social accounts are connected to your GitHub, so the
-    Contact section links GitHub only. When you have LinkedIn/X, add them
-    in a <p align="center"> row exactly like the badges below it.
-  · A public email: GitHub profile → Settings → Public email, then it shows
-    on your profile. I left a slot for it in the Contact section.
+  NUMBERS TO KEEP CURRENT
+  The four figures under the banner come from your site. When they move,
+  update them here and in the banner's small line (both SVG files).
 -->
 
 <p align="center">
@@ -32,48 +26,49 @@
          paper one to light-mode visitors, automatically. -->
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Kyle White — I buy, build, and operate small companies in the Midwest, then wire AI into how they run.">
+    <img src="assets/hero-light.svg" width="100%" alt="Kyle White — backing the builders of American industry. Pre-seed and seed in physical AI.">
   </picture>
 </p>
 
 <p align="center">
-  <a href="#what-i-do"><b>What I do</b></a> &nbsp;·&nbsp;
-  <a href="#selected-work"><b>Selected work</b></a> &nbsp;·&nbsp;
+  <a href="#the-thesis"><b>The thesis</b></a> &nbsp;·&nbsp;
+  <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp;
   <a href="#credentials"><b>Credentials</b></a> &nbsp;·&nbsp;
-  <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp;
+  <a href="#selected-work"><b>Work</b></a> &nbsp;·&nbsp;
   <a href="#contact"><b>Contact</b></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/29-CREDENTIALS-C4703A?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
-  <img src="https://img.shields.io/badge/LEAN%20SIX%20SIGMA-MASTER%20BLACK%20BELT-21262D?style=flat-square&labelColor=0B0D0F" alt="Lean Six Sigma Master Black Belt">
-  <img src="https://img.shields.io/badge/AGENTIC%20AI-IBM-21262D?style=flat-square&labelColor=0B0D0F" alt="Agentic AI — IBM">
+  <img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-C4703A?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures">
+  <img src="https://img.shields.io/badge/TECHSTARS-2024%20ALL--STAR%20MENTOR-21262D?style=flat-square&labelColor=0B0D0F" alt="Techstars 2024 All-Star Mentor">
+  <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-21262D?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
 </p>
+
+| **60** | **$125M** | **4** | **70** |
+|:---:|:---:|:---:|:---:|
+| investments across the accelerator cohorts | in follow-on funding raised by the portfolio | cohorts built at Cointelegraph, from the first | VC partners on the mentor bench |
 
 ---
 
-## What I do
+## The thesis
 
-Most people pick one lane. The work here sits where three of them meet.
+> Physical AI for the industrial machines already running in American plants.
 
-| **Buy & build** | **AI operating systems** | **Capital & diligence** |
-|:---|:---|:---|
-| Small companies in the Mahoning Valley, sourced off-market and held for the long haul. | Agentic workflows and retrieval systems wired into the unglamorous parts: quoting, inventory, dispatch, diligence. Built on Cloudflare Workers and D1. | M&A process, underwriting, treasury, and investor reporting — trained by institutions, run like an owner. |
+Most autonomy money chases new hardware. The bigger market is the equipment America already owns and cannot replace — presses, sorters, lines, fleets — retrofitted with perception and agency. That means investing where the plants, the suppliers, and the founders actually are, which is why this is written from the Steel Valley and not from a coastal demo day.
 
-## Selected work
+Pre-seed and seed, through **[Rustproof Ventures](https://kylewhitevc.github.io/rustproof/)**.
 
-| Project | What it is | Built with |
-|:---|:---|:---|
-| **[Gantry](https://github.com/kylewhitevc/gantry-workwear)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
-| **[Steel & Soil](https://github.com/kylewhitevc/steel-and-soil)** | A farm venture in the Mahoning Valley. | HTML |
-| **[The Referral Desk](https://github.com/kylewhitevc/thereferraldesk)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
-| **[Luxury Direct Booking](https://github.com/kylewhitevc/luxury-direct-booking-site)** | Direct booking pages for premium vacation rentals — $1,500 to build, $99 a month to host. | Static site |
+## Track record
 
-<sub>The fund kits, diligence files, and internal tooling are private. Happy to walk through them.</sub>
+- **Built Cointelegraph's accelerator** from cohort one to cohort four: 60 investments, a 70-partner VC and mentor bench, and $125M in follow-on for the portfolio.
+- **Techstars mentor**, 2024 All-Star.
+- **Named a Top 10 Emerging VC.**
+- **Featured investor**, Venture Forum 2026.
+- **Interviewed Hester Peirce** for Cointelegraph in 2020 — since named head of the SEC's Crypto Task Force.
 
 ## Credentials
 
-> Twenty-nine, across five disciplines. Most people carry one of these.
+> Twenty-nine, across five disciplines. Most investors carry none of them.
 
 | Discipline | Count | What it covers | Issued by |
 |:---|:---:|:---|:---|
@@ -118,6 +113,28 @@ Most people pick one lane. The work here sits where three of them meet.
 
 </details>
 
+## Selected work
+
+Diligence files, fund kits, and internal tooling are private. These are the public ones.
+
+| Project | What it is | Built with |
+|:---|:---|:---|
+| **[Gantry](https://github.com/kylewhitevc/gantry-workwear)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
+| **[Steel & Soil](https://github.com/kylewhitevc/steel-and-soil)** | A farm venture in the Mahoning Valley. | HTML |
+| **[The Referral Desk](https://github.com/kylewhitevc/thereferraldesk)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
+| **[kylewhitevc.github.io](https://github.com/kylewhitevc/kylewhitevc.github.io)** | The full site: thesis, portfolio, speaking, and press. | HTML |
+
+## Speaking
+
+For founders, LPs, and conference stages:
+
+- Building an accelerator that founders and VCs both want in on
+- First-time fund managers: what LPs and founders actually check
+- Physical AI and the industrial heartland
+- Crypto and web3 venture after the hype cycle
+
+<sub>Cointelegraph · Techstars · WKBN 27 · Carnegie Mellon · Venture Forum</sub>
+
 ## Toolbox
 
 <p>
@@ -135,30 +152,22 @@ Most people pick one lane. The work here sits where three of them meet.
   <img src="https://img.shields.io/badge/-Underwriting%20%26%20diligence-C4703A?style=flat-square" alt="Underwriting and diligence">
 </p>
 
-## How I work
-
-> Underwrite like an investor. Operate like an owner. Ship like an engineer.
-
-The leverage is in combining them: a diligence process that knows what an agent can automate, and an AI build that knows what a P&L will actually pay for.
-
-## Now
-
-- **Building** — AI operating systems for Heartland businesses, on Cloudflare Workers and D1.
-- **Buying** — durable small companies in the Mahoning Valley.
-- **Open to** — operating partnerships, co-investment, and diligence work.
-
 ## Contact
 
 <p align="center">
-  <a href="https://github.com/kylewhitevc"><b>GitHub</b></a>
+  <a href="https://kylewhitevc.github.io"><b>Website</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/kylewhitevc/kylewhitevc/issues"><b>Open an issue</b></a>
-  <!-- ADD YOUR LINKS HERE. Copy this line and swap the URL and the label:
-       <a href="https://www.linkedin.com/in/YOUR-HANDLE/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-       Once GitHub shows a public email on your profile, add:
-       <a href="mailto:you@example.com"><b>Email</b></a> -->
+  <a href="https://www.linkedin.com/in/kylewhitepr"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/theDeFiDon"><b>X</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:kpwhite330@gmail.com"><b>Email</b></a>
 </p>
 
-<p align="center"><sub>Youngstown, Ohio</sub></p>
+<p align="center">
+  <a href="https://kylewhitevc.github.io"><img src="https://img.shields.io/badge/BOOK%20KYLE-Calendar-0B0D0F?style=for-the-badge&labelColor=C4703A" alt="Book Kyle"></a>
+</p>
+
+<p align="center"><sub>Youngstown, Ohio · Rustproof Ventures</sub></p>
 
 > **Steel built this valley. Software will keep it.**
