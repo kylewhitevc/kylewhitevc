@@ -1,47 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kyle White — backing the builders of American industry. Pre-seed and seed in physical AI.">
   <defs>
-    <linearGradient id="ink" x1="0" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#0C1015"/>
-      <stop offset="0.55" stop-color="#080B0E"/>
-      <stop offset="1" stop-color="#05070A"/>
+    <linearGradient id="ink" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#0E141B"/>
+      <stop offset="0.55" stop-color="#0A0E13"/>
+      <stop offset="1" stop-color="#070A0D"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#E3C27A"/>
-      <stop offset="0.55" stop-color="#C9A24A"/>
-      <stop offset="1" stop-color="#9C742E"/>
-    </linearGradient>
-    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#C9A24A" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#C9A24A" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
     <clipPath id="frame"><rect width="1200" height="300"/></clipPath>
   </defs>
 
   <g clip-path="url(#frame)">
     <rect width="1200" height="300" fill="url(#ink)"/>
-    <circle cx="1046" cy="292" r="330" fill="url(#halo)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
 
-    <g transform="translate(1038,96) scale(0.15)">
-      <path d="M236 196 H788 V470 C788 650 690 790 512 872 C334 790 236 650 236 470 Z"
-            fill="#3A100C" stroke="url(#gold)" stroke-width="7"/>
-      <path d="M253 213 H771 V470 C771 636 678 772 512 853 C346 772 253 636 253 470 Z"
-            fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-opacity="0.65"/>
+    <g transform="translate(1020,76)">
+      <circle cx="60" cy="60" r="60" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+      <path d="M60 0 V10 M60 110 V120 M0 60 H10 M110 60 H120" stroke="#4FE0BE" stroke-width="2" fill="none"/>
+      <text x="60" y="76" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="600" fill="#F2F6FA">KW</text>
     </g>
-    <text x="1113" y="183" text-anchor="middle" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, serif" font-size="34" font-weight="700" fill="url(#gold)">KW</text>
-    <text x="1113" y="252" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" font-weight="600" letter-spacing="2.4" fill="#8B7A55">EX FERRO</text>
+    <text x="1080" y="200" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#6E7B88">PHYSICAL AI</text>
 
-    <rect x="16" y="16" width="1168" height="268" fill="none" stroke="url(#gold)" stroke-opacity="0.55" stroke-width="1"/>
-    <rect x="25" y="25" width="1150" height="250" fill="none" stroke="url(#gold)" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="64" y="84" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" letter-spacing="4.2" fill="#6E7B88">YOUNGSTOWN, OHIO</text>
 
-    <text x="66" y="74" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="4" fill="#8B7A55">YOUNGSTOWN · OHIO</text>
+    <text x="62" y="148" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="1.5" fill="#F2F6FA">KYLE WHITE</text>
 
-    <text x="63" y="150" font-family="Palatino Linotype, Book Antiqua, Palatino, Georgia, serif" font-size="54" letter-spacing="7" fill="#F1EADA">KYLE WHITE</text>
+    <rect x="64" y="168" width="52" height="3" fill="#4FE0BE"/>
 
-    <rect x="66" y="172" width="86" height="2" fill="url(#gold)"/>
+    <text x="64" y="204" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15.5" fill="#93A0AD">Backing the builders of American industry.</text>
+    <text x="64" y="228" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15.5" fill="#93A0AD">Pre-seed and seed in physical AI.</text>
 
-    <text x="66" y="208" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.5" fill="#98A2AB">Backing the builders of American industry.</text>
-    <text x="66" y="232" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.5" fill="#98A2AB">Pre-seed and seed in physical AI.</text>
+    <text x="64" y="258" font-family="Cascadia Mono, Consolas, monospace" font-size="8.5" letter-spacing="3" fill="#5E6B78">RUSTPROOF VENTURES &#183; 2 EXITS &#183; $2B IN ACQUISITIONS</text>
 
-    <text x="66" y="268" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="3" fill="#7B6B4A">RUSTPROOF VENTURES · 2 EXITS · $2B IN ACQUISITIONS</text>
+    <g stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1">
+      <line x1="0" y1="284" x2="1200" y2="284"/>
+    </g>
+    <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1">
+      <line x1="40" y1="284" x2="40" y2="276"/><line x1="120" y1="284" x2="120" y2="276"/>
+      <line x1="200" y1="284" x2="200" y2="276"/><line x1="280" y1="284" x2="280" y2="276"/>
+      <line x1="360" y1="284" x2="360" y2="276"/><line x1="440" y1="284" x2="440" y2="276"/>
+      <line x1="520" y1="284" x2="520" y2="276"/><line x1="600" y1="284" x2="600" y2="276"/>
+      <line x1="680" y1="284" x2="680" y2="276"/><line x1="760" y1="284" x2="760" y2="276"/>
+      <line x1="840" y1="284" x2="840" y2="276"/><line x1="920" y1="284" x2="920" y2="276"/>
+      <line x1="1000" y1="284" x2="1000" y2="276"/><line x1="1080" y1="284" x2="1080" y2="276"/>
+      <line x1="1160" y1="284" x2="1160" y2="276"/>
+    </g>
+    <rect x="40" y="278" width="1120" height="1.5" fill="#4FE0BE" fill-opacity="0.32"/>
   </g>
 </svg>
