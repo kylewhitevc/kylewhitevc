@@ -1,34 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kyle White — backing the builders of American industry. Pre-seed and seed in physical AI.">
   <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="paper" x1="0" y1="0" x2="0.7" y2="1">
       <stop offset="0" stop-color="#FCFBF8"/>
-      <stop offset="0.55" stop-color="#F5F3EE"/>
-      <stop offset="1" stop-color="#EFEDE6"/>
+      <stop offset="0.6" stop-color="#F6F4EF"/>
+      <stop offset="1" stop-color="#EDEAE2"/>
     </linearGradient>
-    <radialGradient id="emberL" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#A8552B" stop-opacity="0.16"/>
-      <stop offset="0.5" stop-color="#A8552B" stop-opacity="0.04"/>
-      <stop offset="1" stop-color="#A8552B" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="rulesL" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#0F1316" stroke-opacity="0.035" stroke-width="1"/>
-    </pattern>
+    <clipPath id="frame">
+      <rect width="1200" height="300"/>
+    </clipPath>
   </defs>
 
-  <rect width="1200" height="300" fill="url(#paper)"/>
-  <rect width="1200" height="300" fill="url(#rulesL)"/>
-  <circle cx="1030" cy="292" r="340" fill="url(#emberL)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#paper)"/>
 
-  <text x="1136" y="196" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="158" font-weight="700" letter-spacing="4" fill="none" stroke="#A8552B" stroke-opacity="0.2" stroke-width="1.4">KW</text>
+    <g fill="none" stroke="#A8552B" stroke-width="1.2">
+      <circle cx="1150" cy="318" r="150" stroke-opacity="0.16"/>
+      <circle cx="1150" cy="318" r="215" stroke-opacity="0.12"/>
+      <circle cx="1150" cy="318" r="280" stroke-opacity="0.09"/>
+      <circle cx="1150" cy="318" r="345" stroke-opacity="0.07"/>
+      <circle cx="1150" cy="318" r="410" stroke-opacity="0.05"/>
+    </g>
 
-  <text x="64" y="76" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.4" fill="#8A939C">YOUNGSTOWN, OHIO</text>
+    <rect x="998" y="46" width="104" height="104" fill="#0F1316"/>
+    <text x="1050" y="118" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" letter-spacing="1" fill="#FBF9F5">KW</text>
 
-  <text x="62" y="154" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="58" font-weight="300" letter-spacing="8" fill="#0F1316">KYLE WHITE</text>
+    <rect x="998" y="166" width="104" height="1" fill="#A8552B" fill-opacity="0.55"/>
 
-  <rect x="64" y="180" width="72" height="2" fill="#A8552B"/>
+    <text x="64" y="72" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.4" fill="#98A1A9">YOUNGSTOWN, OHIO</text>
 
-  <text x="64" y="214" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#4A555F">Backing the builders of American industry.</text>
-  <text x="64" y="240" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#4A555F">Pre-seed and seed in physical AI.</text>
+    <text x="62" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="62" letter-spacing="0.5" fill="#0F1316">Kyle White</text>
 
-  <text x="64" y="274" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.6" fill="#98A1A9">RUSTPROOF VENTURES · 2 EXITS · $2B IN ACQUISITIONS</text>
+    <rect x="64" y="176" width="72" height="3" fill="#A8552B"/>
+
+    <text x="64" y="212" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17.5" fill="#46515B">Backing the builders of American industry.</text>
+    <text x="64" y="238" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17.5" fill="#46515B">Pre-seed and seed in physical AI.</text>
+
+    <text x="64" y="274" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.6" fill="#A2AAB1">RUSTPROOF VENTURES · 2 EXITS · $2B IN ACQUISITIONS</text>
+  </g>
 </svg>
