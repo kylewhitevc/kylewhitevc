@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="#the-thesis"><b>The thesis</b></a> &nbsp;·&nbsp;
   <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp;
   <a href="#credentials"><b>Credentials</b></a> &nbsp;·&nbsp;
   <a href="#selected-work"><b>Work</b></a> &nbsp;·&nbsp;
@@ -15,29 +14,26 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-C4703A?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures">
+  <a href="https://kylewhitevc.github.io/rustproof/"><img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-C4703A?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures"></a>
   <img src="https://img.shields.io/badge/TECHSTARS-2024%20ALL--STAR%20MENTOR-21262D?style=flat-square&labelColor=0B0D0F" alt="Techstars 2024 All-Star Mentor">
   <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-21262D?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
 </p>
 
-| **$2B** | **2** | **$125M** | **60** |
-|:---:|:---:|:---:|:---:|
-| in acquisitions worked | exits, the latest Interstellar Digital | in follow-on raised by the portfolio | investments across four accelerator cohorts |
+<table align="center" border="0" cellpadding="22" cellspacing="0">
+  <tr>
+    <td align="center"><h3><b>$2B</b></h3><sub>acquisitions</sub></td>
+    <td align="center"><h3><b>2</b></h3><sub>exits</sub></td>
+    <td align="center"><h3><b>$125M</b></h3><sub>follow-on</sub></td>
+    <td align="center"><h3><b>60</b></h3><sub>investments</sub></td>
+  </tr>
+</table>
 
 ---
-
-## The thesis
-
-> Physical AI for the industrial machines already running in American plants.
-
-Most autonomy money chases new hardware. The bigger market is the equipment America already owns and cannot replace — presses, sorters, lines, fleets — retrofitted with perception and agency. That means investing where the plants, the suppliers, and the founders actually are, which is why this is written from the Steel Valley and not from a coastal demo day.
-
-Pre-seed and seed, through **[Rustproof Ventures](https://kylewhitevc.github.io/rustproof/)**.
 
 ## Track record
 
 - **Two exits.** Founded and sold **Interstellar Digital** in 2023, then stayed on as an advisor.
-- **$2B+ in acquisitions** worked, and **$600M+ raised** for portfolio companies.
+- **$2B in acquisitions** and **$600M+ raised** for portfolio companies.
 - **Built Cointelegraph's accelerator** from cohort one to four: 60 investments, 70 VC partners, $125M in follow-on.
 - **Techstars 2024 All-Star Mentor** · **Top 10 Emerging VC** · **Featured investor**, Venture Forum 2026.
 - **Leads investor relations** at CoreNest Capital.
