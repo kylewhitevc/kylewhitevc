@@ -102,7 +102,7 @@ Pre-seed and seed, through **[Rustproof Ventures](https://kylewhitevc.github.io/
 
 ## Selected work
 
-Public repos first. The diligence files, fund kits, and internal tooling are behind a verified gate.
+Public repos first. The operating models behind these brands — supplier sheets, unit economics, launch plans — are behind a verified gate.
 
 | Project | What it is | Built with |
 |:---|:---|:---|
