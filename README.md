@@ -91,14 +91,13 @@ Pre-seed and seed, through **[Rustproof Ventures](https://kylewhitevc.github.io/
 
 ## Selected work
 
-Public repos first. The operating models behind these brands — supplier sheets, unit economics, launch plans — are behind a verified gate.
+Three builds, all white-label ready. Take the design and the code, put your name on it, launch. The full breakdown of each — live site, source, what's included — is behind a verified gate.
 
-| Project | What it is | Built with |
+| Build | What it is | Built with |
 |:---|:---|:---|
-| **[Gantry](https://github.com/kylewhitevc/gantry-workwear)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
-| **[Steel & Soil](https://github.com/kylewhitevc/steel-and-soil)** | A farm venture in the Mahoning Valley. | HTML |
-| **[The Referral Desk](https://github.com/kylewhitevc/thereferraldesk)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
-| **[kylewhitevc.github.io](https://github.com/kylewhitevc/kylewhitevc.github.io)** | The full site: thesis, portfolio, speaking, and press. | HTML |
+| **[Gantry](https://kylewhitevc.github.io/gantry-workwear/)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
+| **[The Referral Desk](https://thereferraldesk.com)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
+| **Luxury Direct Booking** | Direct booking pages for premium stays — $1,500 to build, $99 a month to host. | Static site |
 
 <p align="center">
   <a href="https://selected-work-hfbfyk-preview.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-C4703A?style=for-the-badge&labelColor=0B0D0F" alt="Private index — request verified access"></a>
