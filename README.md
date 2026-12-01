@@ -19,14 +19,9 @@
   <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-21262D?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
 </p>
 
-<table align="center" border="0" cellpadding="22" cellspacing="0">
-  <tr>
-    <td align="center"><h3><b>$2B</b></h3><sub>acquisitions</sub></td>
-    <td align="center"><h3><b>2</b></h3><sub>exits</sub></td>
-    <td align="center"><h3><b>$125M</b></h3><sub>follow-on</sub></td>
-    <td align="center"><h3><b>60</b></h3><sub>investments</sub></td>
-  </tr>
-</table>
+<div align="center">
+  <h3><b>$2B</b> <sub>in acquisitions</sub> &nbsp;·&nbsp; <b>2</b> <sub>exits</sub> &nbsp;·&nbsp; <b>$125M</b> <sub>follow-on raised</sub> &nbsp;·&nbsp; <b>60</b> <sub>investments</sub></h3>
+</div>
 
 ---
 
