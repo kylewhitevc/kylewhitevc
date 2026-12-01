@@ -91,7 +91,7 @@ Three builds, all white-label ready. Take the design and the code, put your name
 | **Luxury Direct Booking** | Direct booking pages for premium stays — $1,500 to build, $99 a month to host. | Static site |
 
 <p align="center">
-  <a href="https://selected-work-hfbfyk-preview.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-C4703A?style=for-the-badge&labelColor=0B0D0F" alt="Private index — request verified access"></a>
+  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-C4703A?style=for-the-badge&labelColor=0B0D0F" alt="Private index — request verified access"></a>
 </p>
 
 ## Speaking
