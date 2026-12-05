@@ -16,7 +16,6 @@
 <p align="center">
   <a href="https://kylewhitevc.github.io/rustproof/"><img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-4FE0BE?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures"></a>
   <img src="https://img.shields.io/badge/TECHSTARS-2024%20ALL--STAR%20MENTOR-1A2026?style=flat-square&labelColor=0B0D0F" alt="Techstars 2024 All-Star Mentor">
-  <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-1A2026?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
 </p>
 
 <div align="center">
@@ -35,48 +34,48 @@
 
 ## Credentials
 
-> Twenty-nine, across five disciplines. Most investors carry none of them.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kylewhite-credentials.pages.dev/credentials-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://kylewhite-credentials.pages.dev/credentials-light.svg">
+    <img src="https://kylewhite-credentials.pages.dev/credentials-light.svg" width="100%" alt="Twenty-nine professional credentials across five disciplines, issued by Goldman Sachs, Bank of America, Fidelity International, DLA Piper, IBM, Project Management Institute, IIBA, CompTIA, CBRE, NASBA and Carnegie Mellon University.">
+  </picture>
+</p>
 
-| Discipline | Count | What it covers | Issued by |
-|:---|:---:|:---|:---|
-| **Capital markets & M&A** | 5 | Investment banking M&A, private UHNW banking, investment management, M&A for AI innovation, treasury foundations | Bank of America · Goldman Sachs · Fidelity International · DLA Piper · NASBA |
-| **AI & agents** | 5 | Agentic AI, multiagent systems, retrieval-augmented generation, AI ethics | IBM · PMI |
-| **Operations & process** | 6 | Lean Six Sigma Master Black Belt, Green Belt, process modeling, operational leadership, Industry 4.0 | PMI · Goldman Sachs |
-| **Analysis & strategy** | 6 | Predictive analytics and data mining, business analysis, digital strategy, negotiation, strategic partnerships | IIBA · PMI |
-| **Security, risk & ventures** | 7 | Ethical hacking, security metrics, SMB cybersecurity, crisis communication, entrepreneurship, facilities management | CompTIA · IIBA · PMI · CBRE · NASBA · Carnegie Mellon |
+<p align="center"><sub>Issuer marks are the property of their owners.</sub></p>
 
 <details>
 <summary><b>All 29, with issuers</b></summary>
 
-1. **Honorary Alumnus** — U.S.–China Innovation and Entrepreneurship Association, Carnegie Mellon University
-2. **Operational Leadership** — Goldman Sachs
-3. **Private UHNW Banking** — Bank of America
-4. **Investment Management** — Fidelity International
-5. **Mergers & Acquisitions for AI Innovation** — DLA Piper
-6. **Investment Banking M&A** — Bank of America
-7. **Unleashing the Power of AI Agents** — IBM
-8. **Make Agentic AI Work for You** — IBM
-9. **Facilities Management** — CBRE
-10. **Foundations of Treasury Management** — National Association of State Boards of Accountancy
-11. **Retrieval Augmented Generation** — IBM
-12. **The Rise of Multiagent Systems** — IBM
-13. **Predictive Analytics: Data Mining** — IIBA
-14. **Ethics in the Age of Generative AI** — Project Management Institute
-15. **Business Analysis in a Virtual Environment** — Project Management Institute
-16. **Crisis Communication After a Ransomware or Cybersecurity Attack** — IIBA
-17. **Driving Measurable, Sustainable Change** — Project Management Institute
-18. **Lean Six Sigma Master Black Belt** — Project Management Institute
-19. **Leveraging Security Metrics** — IIBA
-20. **Cybersecurity for Small and Medium Businesses** — IIBA
-21. **Business Process Modeling** — Project Management Institute
-22. **Six Sigma Green Belt** — Project Management Institute
-23. **Business Analysis: Essential Tools and Techniques** — IIBA
-24. **Foundations of the Fourth Industrial Revolution (Industry 4.0)** — Project Management Institute
-25. **Strategic Partnerships: Ecosystems and Platforms** — Project Management Institute
-26. **Ethical Hacking: Evading IDS, Firewalls, and Honeypots** — CompTIA
-27. **Digital Strategy** — Project Management Institute
-28. **Entrepreneurship Foundations** — National Association of State Boards of Accountancy
-29. **Negotiation Foundations** — Project Management Institute
+1. **Honorary Alumnus**, U.S.-China Innovation and Entrepreneurship Association, Carnegie Mellon University
+2. **Operational Leadership**, Goldman Sachs
+3. **Private UHNW Banking**, Bank of America
+4. **Investment Management**, Fidelity International
+5. **Mergers & Acquisitions for AI Innovation**, DLA Piper
+6. **Investment Banking M&A**, Bank of America
+7. **Unleashing the Power of AI Agents**, IBM
+8. **Make Agentic AI Work for You**, IBM
+9. **Facilities Management**, CBRE
+10. **Foundations of Treasury Management**, National Association of State Boards of Accountancy
+11. **Retrieval Augmented Generation**, IBM
+12. **The Rise of Multiagent Systems**, IBM
+13. **Predictive Analytics: Data Mining**, IIBA
+14. **Ethics in the Age of Generative AI**, Project Management Institute
+15. **Business Analysis in a Virtual Environment**, Project Management Institute
+16. **Crisis Communication After a Ransomware or Cybersecurity Attack**, IIBA
+17. **Driving Measurable, Sustainable Change**, Project Management Institute
+18. **Lean Six Sigma Master Black Belt**, Project Management Institute
+19. **Leveraging Security Metrics**, IIBA
+20. **Cybersecurity for Small and Medium Businesses**, IIBA
+21. **Business Process Modeling**, Project Management Institute
+22. **Six Sigma Green Belt**, Project Management Institute
+23. **Business Analysis: Essential Tools and Techniques**, IIBA
+24. **Foundations of the Fourth Industrial Revolution (Industry 4.0)**, Project Management Institute
+25. **Strategic Partnerships: Ecosystems and Platforms**, Project Management Institute
+26. **Ethical Hacking: Evading IDS, Firewalls, and Honeypots**, CompTIA
+27. **Digital Strategy**, Project Management Institute
+28. **Entrepreneurship Foundations**, National Association of State Boards of Accountancy
+29. **Negotiation Foundations**, Project Management Institute
 
 </details>
 
