@@ -15,16 +15,16 @@
     <rect width="1200" height="300" fill="url(#paper)"/>
     <rect width="1200" height="300" fill="url(#gridL)"/>
 
-    <g transform="translate(1020,76)">
+    <g transform="translate(1016,96)">
       <circle cx="60" cy="60" r="60" fill="none" stroke="#0A0E13" stroke-opacity="0.16" stroke-width="1.2"/>
       <path d="M60 0 V10 M60 110 V120 M0 60 H10 M110 60 H120" stroke="#0E9E86" stroke-width="2" fill="none"/>
       <text x="60" y="76" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="600" fill="#0C1218">KW</text>
     </g>
-    <text x="1080" y="200" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#5B6874">PHYSICAL AI</text>
+    <text x="1076" y="236" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="8" letter-spacing="2.6" fill="#5B6874">PHYSICAL AI</text>
 
     <text x="64" y="84" font-family="Cascadia Mono, Consolas, monospace" font-size="9.5" letter-spacing="4.2" fill="#5B6874">YOUNGSTOWN, OHIO</text>
 
-    <text x="62" y="148" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="1.5" fill="#0C1218">KYLE WHITE</text>
+    <text x="64" y="148" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="1.5" fill="#0C1218">KYLE WHITE</text>
 
     <rect x="64" y="168" width="52" height="3" fill="#0E9E86"/>
 

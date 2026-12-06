@@ -2,79 +2,81 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Kyle White — backing the builders of American industry. Exited Founder supporting America.">
+    <img src="assets/hero-light.svg" width="100%" alt="Kyle White — backing the builders of American industry. Pre-seed and seed in physical AI.">
   </picture>
 </p>
 
 <p align="center">
   <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp;
-  <a href="#certified-expert"><b>Certified expert</b></a> &nbsp;·&nbsp;
+  <a href="#credentials"><b>Credentials</b></a> &nbsp;·&nbsp;
   <a href="#selected-work"><b>Work</b></a> &nbsp;·&nbsp;
   <a href="#contact"><b>Contact</b></a>
 </p>
 
 <p align="center">
-  <a href="https://kylewhitevc.github.io/rustproof/"><img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-4FE0BE?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures"></a>
-  <img src="https://img.shields.io/badge/TECHSTARS-2024%20ALL--STAR%20MENTOR-1A2026?style=flat-square&labelColor=0B0D0F" alt="Techstars 2024 All-Star Mentor">
+  <a href="https://kylewhitevc.github.io/rustproof/"><img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-4FE0BE?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures"></a>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/TECHSTARS-2024%20ALL--STAR%20MENTOR-1A2026?style=flat-square&labelColor=0B0D0F" alt="Techstars 2024 All-Star Mentor">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-1A2026?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
 </p>
 
 <div align="center">
-  <h3><b>$2B</b>&nbsp;<sub>in&nbsp;acquisitions</sub>&nbsp;· <b>2</b>&nbsp;<sub>exits</sub>&nbsp;· <b>$125M</b>&nbsp;<sub>follow-on&nbsp;raised</sub>&nbsp;· <b>60</b>&nbsp;<sub>investments</sub></h3>
+  <h3><b>$2B</b>&nbsp;<sub>in&nbsp;acquisitions</sub>&nbsp;·&nbsp;<b>2</b>&nbsp;<sub>exits</sub>&nbsp;·&nbsp;<b>$125M</b>&nbsp;<sub>follow-on&nbsp;raised</sub>&nbsp;·&nbsp;<b>60</b>&nbsp;<sub>investments</sub></h3>
 </div>
 
 ---
 
 ## Track record
 
-- **Two exits.** Founded and sold **Interstellar Digital** in 2023, sold Kyle White PR in 2017.
+- **Two exits.** Founded and sold **Interstellar Digital** in 2023, then stayed on as an advisor.
 - **$2B in acquisitions** and **$600M+ raised** for portfolio companies.
 - **Built Cointelegraph's accelerator** from cohort one to four: 60 investments, 70 VC partners, $125M in follow-on.
 - **Techstars 2024 All-Star Mentor** · **Top 10 Emerging VC** · **Featured investor**, Venture Forum 2026.
+- **Leads investor relations** at CoreNest Capital.
 
-## Certified by the best
+## Credentials
 
-Twenty-nine certifications across five disciplines. 
+> Twenty-nine, across five disciplines. Most investors carry none of them.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://kylewhite-credentials.pages.dev/certified-expert-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://kylewhite-credentials.pages.dev/certified-expert-light.svg">
-    <img src="https://kylewhite-credentials.pages.dev/certified-expert-light.svg" width="100%" alt="Certified expert: twenty-nine certifications across five disciplines, issued by Goldman Sachs, Bank of America, Fidelity International, DLA Piper, IBM, Project Management Institute, IIBA, CompTIA, CBRE, NASBA and Carnegie Mellon University.">
-  </picture>
-</p>
+| Discipline | Count | What it covers | Issued by |
+|:---|:---:|:---|:---|
+| **Capital markets & M&A** | 5 | Investment banking M&A, private UHNW banking, investment management, M&A for AI innovation, treasury foundations | Bank of America · Goldman Sachs · Fidelity International · DLA Piper · NASBA |
+| **AI & agents** | 5 | Agentic AI, multiagent systems, retrieval-augmented generation, AI ethics | IBM · PMI |
+| **Operations & process** | 6 | Lean Six Sigma Master Black Belt, Green Belt, process modeling, operational leadership, Industry 4.0 | PMI · Goldman Sachs |
+| **Analysis & strategy** | 6 | Predictive analytics and data mining, business analysis, digital strategy, negotiation, strategic partnerships | IIBA · PMI |
+| **Security, risk & ventures** | 7 | Ethical hacking, security metrics, SMB cybersecurity, crisis communication, entrepreneurship, facilities management | CompTIA · IIBA · PMI · CBRE · NASBA · Carnegie Mellon |
 
 <details>
-<summary><b>All 29 certifications, with issuers</b></summary>
+<summary><b>All 29, with issuers</b></summary>
 
-1. **Honorary Alumnus**, U.S.-China Innovation and Entrepreneurship Association, Carnegie Mellon University
-2. **Operational Leadership**, Goldman Sachs
-3. **Private UHNW Banking**, Bank of America
-4. **Investment Management**, Fidelity International
-5. **Mergers & Acquisitions for AI Innovation**, DLA Piper
-6. **Investment Banking M&A**, Bank of America
-7. **Unleashing the Power of AI Agents**, IBM
-8. **Make Agentic AI Work for You**, IBM
-9. **Facilities Management**, CBRE
-10. **Foundations of Treasury Management**, National Association of State Boards of Accountancy
-11. **Retrieval Augmented Generation**, IBM
-12. **The Rise of Multiagent Systems**, IBM
-13. **Predictive Analytics: Data Mining**, IIBA
-14. **Ethics in the Age of Generative AI**, Project Management Institute
-15. **Business Analysis in a Virtual Environment**, Project Management Institute
-16. **Crisis Communication After a Ransomware or Cybersecurity Attack**, IIBA
-17. **Driving Measurable, Sustainable Change**, Project Management Institute
-18. **Lean Six Sigma Master Black Belt**, Project Management Institute
-19. **Leveraging Security Metrics**, IIBA
-20. **Cybersecurity for Small and Medium Businesses**, IIBA
-21. **Business Process Modeling**, Project Management Institute
-22. **Six Sigma Green Belt**, Project Management Institute
-23. **Business Analysis: Essential Tools and Techniques**, IIBA
-24. **Foundations of the Fourth Industrial Revolution (Industry 4.0)**, Project Management Institute
-25. **Strategic Partnerships: Ecosystems and Platforms**, Project Management Institute
-26. **Ethical Hacking: Evading IDS, Firewalls, and Honeypots**, CompTIA
-27. **Digital Strategy**, Project Management Institute
-28. **Entrepreneurship Foundations**, National Association of State Boards of Accountancy
-29. **Negotiation Foundations**, Project Management Institute
+1. **Honorary Alumnus** — U.S.–China Innovation and Entrepreneurship Association, Carnegie Mellon University
+2. **Operational Leadership** — Goldman Sachs
+3. **Private UHNW Banking** — Bank of America
+4. **Investment Management** — Fidelity International
+5. **Mergers & Acquisitions for AI Innovation** — DLA Piper
+6. **Investment Banking M&A** — Bank of America
+7. **Unleashing the Power of AI Agents** — IBM
+8. **Make Agentic AI Work for You** — IBM
+9. **Facilities Management** — CBRE
+10. **Foundations of Treasury Management** — National Association of State Boards of Accountancy
+11. **Retrieval Augmented Generation** — IBM
+12. **The Rise of Multiagent Systems** — IBM
+13. **Predictive Analytics: Data Mining** — IIBA
+14. **Ethics in the Age of Generative AI** — Project Management Institute
+15. **Business Analysis in a Virtual Environment** — Project Management Institute
+16. **Crisis Communication After a Ransomware or Cybersecurity Attack** — IIBA
+17. **Driving Measurable, Sustainable Change** — Project Management Institute
+18. **Lean Six Sigma Master Black Belt** — Project Management Institute
+19. **Leveraging Security Metrics** — IIBA
+20. **Cybersecurity for Small and Medium Businesses** — IIBA
+21. **Business Process Modeling** — Project Management Institute
+22. **Six Sigma Green Belt** — Project Management Institute
+23. **Business Analysis: Essential Tools and Techniques** — IIBA
+24. **Foundations of the Fourth Industrial Revolution (Industry 4.0)** — Project Management Institute
+25. **Strategic Partnerships: Ecosystems and Platforms** — Project Management Institute
+26. **Ethical Hacking: Evading IDS, Firewalls, and Honeypots** — CompTIA
+27. **Digital Strategy** — Project Management Institute
+28. **Entrepreneurship Foundations** — National Association of State Boards of Accountancy
+29. **Negotiation Foundations** — Project Management Institute
 
 </details>
 
@@ -104,17 +106,17 @@ For founders, LPs, and industrial buyers:
 ## Toolbox
 
 <p>
-  <img src="https://img.shields.io/badge/-Python-0B0D0F?style=flat-square" alt="Python">
-  <img src="https://img.shields.io/badge/-JavaScript-0B0D0F?style=flat-square" alt="JavaScript">
-  <img src="https://img.shields.io/badge/-HTML%20%C2%B7%20CSS-0B0D0F?style=flat-square" alt="HTML and CSS">
-  <img src="https://img.shields.io/badge/-Cloudflare%20Workers-0B0D0F?style=flat-square" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/-Python-0B0D0F?style=flat-square" alt="Python">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-JavaScript-0B0D0F?style=flat-square" alt="JavaScript">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-HTML%20%C2%B7%20CSS-0B0D0F?style=flat-square" alt="HTML and CSS">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-Cloudflare%20Workers-0B0D0F?style=flat-square" alt="Cloudflare Workers">&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/-Cloudflare%20D1-0B0D0F?style=flat-square" alt="Cloudflare D1">
 </p>
 <p>
-  <img src="https://img.shields.io/badge/-Agentic%20systems-4FE0BE?style=flat-square" alt="Agentic systems">
-  <img src="https://img.shields.io/badge/-RAG-4FE0BE?style=flat-square" alt="Retrieval augmented generation">
-  <img src="https://img.shields.io/badge/-Lean%20Six%20Sigma-4FE0BE?style=flat-square" alt="Lean Six Sigma">
-  <img src="https://img.shields.io/badge/-M%26A-4FE0BE?style=flat-square" alt="Mergers and acquisitions">
+  <img src="https://img.shields.io/badge/-Agentic%20systems-4FE0BE?style=flat-square" alt="Agentic systems">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-RAG-4FE0BE?style=flat-square" alt="Retrieval augmented generation">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-Lean%20Six%20Sigma-4FE0BE?style=flat-square" alt="Lean Six Sigma">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-M%26A-4FE0BE?style=flat-square" alt="Mergers and acquisitions">&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/-Underwriting%20%26%20diligence-4FE0BE?style=flat-square" alt="Underwriting and diligence">
 </p>
 
@@ -127,7 +129,7 @@ For founders, LPs, and industrial buyers:
   &nbsp;·&nbsp;
   <a href="https://x.com/theDeFiDon"><b>X</b></a>
   &nbsp;·&nbsp;
-  <a href="mailto:kpwhite330@gmail.com"><b>Email</b></a>
+  <a href="mailto:kylecapital330@gmail.com"><b>Email</b></a>
 </p>
 
 <p align="center">
