@@ -26,13 +26,12 @@
 
 ## Track record
 
-- **Two exits.** Founded and sold **Interstellar Digital** in 2023, then stayed on as an advisor.
+- **Two exits.** Founded and sold **Interstellar Digital** in 2023, sold Kyle White PR in 2017.
 - **$2B in acquisitions** and **$600M+ raised** for portfolio companies.
 - **Built Cointelegraph's accelerator** from cohort one to four: 60 investments, 70 VC partners, $125M in follow-on.
 - **Techstars 2024 All-Star Mentor** · **Top 10 Emerging VC** · **Featured investor**, Venture Forum 2026.
-- **Leads investor relations** at CoreNest Capital.
 
-## Certified expert
+## Certified By The Best
 
 Twenty-nine certifications across five disciplines. The institutions below are the ones showing off.
 
