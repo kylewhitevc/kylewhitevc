@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Kyle White — backing the builders of American industry. Pre-seed and seed in physical AI.">
+    <img src="assets/hero-light.svg" width="100%" alt="Kyle White — backing the builders of American industry. Exited Founder supporting America.">
   </picture>
 </p>
 
@@ -33,7 +33,7 @@
 
 ## Certified by the best
 
-Twenty-nine certifications across five disciplines. The institutions below are the ones showing off.
+Twenty-nine certifications across five disciplines. 
 
 <p align="center">
   <picture>
@@ -42,8 +42,6 @@ Twenty-nine certifications across five disciplines. The institutions below are t
     <img src="https://kylewhite-credentials.pages.dev/certified-expert-light.svg" width="100%" alt="Certified expert: twenty-nine certifications across five disciplines, issued by Goldman Sachs, Bank of America, Fidelity International, DLA Piper, IBM, Project Management Institute, IIBA, CompTIA, CBRE, NASBA and Carnegie Mellon University.">
   </picture>
 </p>
-
-<p align="center"><sub>Issuer marks are the property of their owners.</sub></p>
 
 <details>
 <summary><b>All 29 certifications, with issuers</b></summary>
