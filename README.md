@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp;
-  <a href="#credentials"><b>Credentials</b></a> &nbsp;·&nbsp;
+  <a href="#certified-expert"><b>Certified expert</b></a> &nbsp;·&nbsp;
   <a href="#selected-work"><b>Work</b></a> &nbsp;·&nbsp;
   <a href="#contact"><b>Contact</b></a>
 </p>
@@ -32,20 +32,22 @@
 - **Techstars 2024 All-Star Mentor** · **Top 10 Emerging VC** · **Featured investor**, Venture Forum 2026.
 - **Leads investor relations** at CoreNest Capital.
 
-## Credentials
+## Certified expert
+
+Twenty-nine certifications across five disciplines. The institutions below are the ones showing off.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://kylewhite-credentials.pages.dev/credentials-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://kylewhite-credentials.pages.dev/credentials-light.svg">
-    <img src="https://kylewhite-credentials.pages.dev/credentials-light.svg" width="100%" alt="Twenty-nine professional credentials across five disciplines, issued by Goldman Sachs, Bank of America, Fidelity International, DLA Piper, IBM, Project Management Institute, IIBA, CompTIA, CBRE, NASBA and Carnegie Mellon University.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://kylewhite-credentials.pages.dev/certified-expert-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://kylewhite-credentials.pages.dev/certified-expert-light.svg">
+    <img src="https://kylewhite-credentials.pages.dev/certified-expert-light.svg" width="100%" alt="Certified expert: twenty-nine certifications across five disciplines, issued by Goldman Sachs, Bank of America, Fidelity International, DLA Piper, IBM, Project Management Institute, IIBA, CompTIA, CBRE, NASBA and Carnegie Mellon University.">
   </picture>
 </p>
 
 <p align="center"><sub>Issuer marks are the property of their owners.</sub></p>
 
 <details>
-<summary><b>All 29, with issuers</b></summary>
+<summary><b>All 29 certifications, with issuers</b></summary>
 
 1. **Honorary Alumnus**, U.S.-China Innovation and Entrepreneurship Association, Carnegie Mellon University
 2. **Operational Leadership**, Goldman Sachs
