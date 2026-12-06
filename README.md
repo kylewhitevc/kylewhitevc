@@ -31,7 +31,7 @@
 - **Built Cointelegraph's accelerator** from cohort one to four: 60 investments, 70 VC partners, $125M in follow-on.
 - **Techstars 2024 All-Star Mentor** · **Top 10 Emerging VC** · **Featured investor**, Venture Forum 2026.
 
-## Certified By The Best
+## Certified by the best
 
 Twenty-nine certifications across five disciplines. The institutions below are the ones showing off.
 
