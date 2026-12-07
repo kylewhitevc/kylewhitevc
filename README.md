@@ -82,12 +82,16 @@
 
 ## Selected work
 
-Five builds: a live consumer product, a deals page, and three white-label sites. Take the design and the code, put your name on it, launch. The full breakdown of each — live site, source, what's included — is behind a verified gate.
+Nine builds: consumer products, a farm, an open index, a fund, and three white-label sites. Take the design and the code, put your name on it, launch — where a build is private, the description stays and the walkthrough comes on request. The full breakdown of each is behind a verified gate.
 
 | Build | What it is | Built with |
 |:---|:---|:---|
 | **[Garmint](https://garmint.pages.dev)** | A style quiz that turns a minute of taps into a shoppable page, with weekly price checks and 90% of the commission to whoever shares it. | HTML · retailer catalogue |
 | **[EREDO](https://eredo-house-eredo.static.hf.space/)** | Italian and Spanish tailoring, marked down, ordered by how deep the cut goes. | HTML · CSS |
+| **[CRANE](https://kylewhitevc.github.io/crane/)** | Remote claw rigs that turn play into contact-rich robot training data — playable simulation, build book, investor and data rooms. | HTML · canvas |
+| **[Startup Index](https://startup-index-u116fy-preview.freebuff.site)** | An open index of Solana startups: founder history, shipped work, repository activity and verified onchain programs. | JavaScript · Workers · D1 |
+| **[Steel & Soil](https://kylewhitevc.github.io/steel-and-soil/)** | A farm venture in the Mahoning Valley, written like a county extension report instead of a pitch. | HTML · CSS |
+| **[Rustproof Ventures](https://kylewhitevc.github.io/rustproof/)** | A fund site that argues its thesis with the figures behind it, plus a gated investor room. | Static site |
 | **[Gantry](https://kylewhitevc.github.io/gantry-workwear/)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
 | **[The Referral Desk](https://thereferraldesk.com)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
 | **Luxury Direct Booking** | Direct booking pages for premium stays — $1,500 to build, $99 a month to host. | Static site |
