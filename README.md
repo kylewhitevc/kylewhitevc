@@ -23,6 +23,10 @@
   <h3><b>$2B</b>&nbsp;<sub>in&nbsp;acquisitions</sub>&nbsp;·&nbsp;<b>2</b>&nbsp;<sub>exits</sub>&nbsp;·&nbsp;<b>$125M</b>&nbsp;<sub>follow-on&nbsp;raised</sub>&nbsp;·&nbsp;<b>60</b>&nbsp;<sub>investments</sub></h3>
 </div>
 
+<p align="center">
+  <img src="assets/contrib-december.svg" width="100%" alt="December 2026: 143 contributions across 6 active days">
+</p>
+
 ---
 
 ## Track record
