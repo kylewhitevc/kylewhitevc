@@ -82,10 +82,12 @@
 
 ## Selected work
 
-Three builds, all white-label ready. Take the design and the code, put your name on it, launch. The full breakdown of each — live site, source, what's included — is behind a verified gate.
+Five builds: a live consumer product, a deals page, and three white-label sites. Take the design and the code, put your name on it, launch. The full breakdown of each — live site, source, what's included — is behind a verified gate.
 
 | Build | What it is | Built with |
 |:---|:---|:---|
+| **[Garmint](https://garmint.pages.dev)** | A style quiz that turns a minute of taps into a shoppable page, with weekly price checks and 90% of the commission to whoever shares it. | HTML · retailer catalogue |
+| **[EREDO](https://eredo-house-eredo.static.hf.space/)** | Italian and Spanish tailoring, marked down, ordered by how deep the cut goes. | HTML · CSS |
 | **[Gantry](https://kylewhitevc.github.io/gantry-workwear/)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
 | **[The Referral Desk](https://thereferraldesk.com)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
 | **Luxury Direct Booking** | Direct booking pages for premium stays — $1,500 to build, $99 a month to host. | Static site |
