@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Kyle White — backing the builders of American industry. Pre-seed and seed in physical AI.">
+    <img src="assets/hero-light.svg" width="100%" alt="Kyle White, backing the builders of American industry. Pre-seed and seed in physical AI.">
   </picture>
 </p>
 
@@ -48,56 +48,50 @@
 <details>
 <summary><b>All 29, with issuers</b></summary>
 
-1. **Honorary Alumnus** — U.S.–China Innovation and Entrepreneurship Association, Carnegie Mellon University
-2. **Operational Leadership** — Goldman Sachs
-3. **Private UHNW Banking** — Bank of America
-4. **Investment Management** — Fidelity International
-5. **Mergers & Acquisitions for AI Innovation** — DLA Piper
-6. **Investment Banking M&A** — Bank of America
-7. **Unleashing the Power of AI Agents** — IBM
-8. **Make Agentic AI Work for You** — IBM
-9. **Facilities Management** — CBRE
-10. **Foundations of Treasury Management** — National Association of State Boards of Accountancy
-11. **Retrieval Augmented Generation** — IBM
-12. **The Rise of Multiagent Systems** — IBM
-13. **Predictive Analytics: Data Mining** — IIBA
-14. **Ethics in the Age of Generative AI** — Project Management Institute
-15. **Business Analysis in a Virtual Environment** — Project Management Institute
-16. **Crisis Communication After a Ransomware or Cybersecurity Attack** — IIBA
-17. **Driving Measurable, Sustainable Change** — Project Management Institute
-18. **Lean Six Sigma Master Black Belt** — Project Management Institute
-19. **Leveraging Security Metrics** — IIBA
-20. **Cybersecurity for Small and Medium Businesses** — IIBA
-21. **Business Process Modeling** — Project Management Institute
-22. **Six Sigma Green Belt** — Project Management Institute
-23. **Business Analysis: Essential Tools and Techniques** — IIBA
-24. **Foundations of the Fourth Industrial Revolution (Industry 4.0)** — Project Management Institute
-25. **Strategic Partnerships: Ecosystems and Platforms** — Project Management Institute
-26. **Ethical Hacking: Evading IDS, Firewalls, and Honeypots** — CompTIA
-27. **Digital Strategy** — Project Management Institute
-28. **Entrepreneurship Foundations** — National Association of State Boards of Accountancy
-29. **Negotiation Foundations** — Project Management Institute
+1. **Honorary Alumnus**, U.S.–China Innovation and Entrepreneurship Association, Carnegie Mellon University
+2. **Operational Leadership**, Goldman Sachs
+3. **Private UHNW Banking**, Bank of America
+4. **Investment Management**, Fidelity International
+5. **Mergers & Acquisitions for AI Innovation**, DLA Piper
+6. **Investment Banking M&A**, Bank of America
+7. **Unleashing the Power of AI Agents**, IBM
+8. **Make Agentic AI Work for You**, IBM
+9. **Facilities Management**, CBRE
+10. **Foundations of Treasury Management**, National Association of State Boards of Accountancy
+11. **Retrieval Augmented Generation**, IBM
+12. **The Rise of Multiagent Systems**, IBM
+13. **Predictive Analytics: Data Mining**, IIBA
+14. **Ethics in the Age of Generative AI**, Project Management Institute
+15. **Business Analysis in a Virtual Environment**, Project Management Institute
+16. **Crisis Communication After a Ransomware or Cybersecurity Attack**, IIBA
+17. **Driving Measurable, Sustainable Change**, Project Management Institute
+18. **Lean Six Sigma Master Black Belt**, Project Management Institute
+19. **Leveraging Security Metrics**, IIBA
+20. **Cybersecurity for Small and Medium Businesses**, IIBA
+21. **Business Process Modeling**, Project Management Institute
+22. **Six Sigma Green Belt**, Project Management Institute
+23. **Business Analysis: Essential Tools and Techniques**, IIBA
+24. **Foundations of the Fourth Industrial Revolution (Industry 4.0)**, Project Management Institute
+25. **Strategic Partnerships: Ecosystems and Platforms**, Project Management Institute
+26. **Ethical Hacking: Evading IDS, Firewalls, and Honeypots**, CompTIA
+27. **Digital Strategy**, Project Management Institute
+28. **Entrepreneurship Foundations**, National Association of State Boards of Accountancy
+29. **Negotiation Foundations**, Project Management Institute
 
 </details>
 
 ## Selected work
 
-Nine builds: consumer products, a farm, an open index, a fund, and three white-label sites. Take the design and the code, put your name on it, launch — where a build is private, the description stays and the walkthrough comes on request. The full breakdown of each is behind a verified gate.
+Three white-label builds. Take the design and the code, put your name on it, launch. The full breakdown of each is behind a verified gate.
 
 | Build | What it is | Built with |
 |:---|:---|:---|
 | **[Garmint](https://garmint.pages.dev)** | A style quiz that turns a minute of taps into a shoppable page, with weekly price checks and 90% of the commission to whoever shares it. | HTML · retailer catalogue |
-| **[EREDO](https://eredo-house-eredo.static.hf.space/)** | Italian and Spanish tailoring, marked down, ordered by how deep the cut goes. | HTML · CSS |
-| **[CRANE](https://kylewhitevc.github.io/crane/)** | Remote claw rigs that turn play into contact-rich robot training data — playable simulation, build book, investor and data rooms. | HTML · canvas |
-| **[Startup Index](https://startup-index-u116fy-preview.freebuff.site)** | An open index of Solana startups: founder history, shipped work, repository activity and verified onchain programs. | JavaScript · Workers · D1 |
-| **[Steel & Soil](https://kylewhitevc.github.io/steel-and-soil/)** | A farm venture in the Mahoning Valley, written like a county extension report instead of a pitch. | HTML · CSS |
-| **[Rustproof Ventures](https://kylewhitevc.github.io/rustproof/)** | A fund site that argues its thesis with the figures behind it, plus a gated investor room. | Static site |
 | **[Gantry](https://kylewhitevc.github.io/gantry-workwear/)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
 | **[The Referral Desk](https://thereferraldesk.com)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
-| **Luxury Direct Booking** | Direct booking pages for premium stays — $1,500 to build, $99 a month to host. | Static site |
 
 <p align="center">
-  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-4FE0BE?style=for-the-badge&labelColor=0B0D0F" alt="Private index — request verified access"></a>
+  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-4FE0BE?style=for-the-badge&labelColor=0B0D0F" alt="Private index, request verified access"></a>
 </p>
 
 ## Speaking
