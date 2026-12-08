@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="52" viewBox="0 0 320 52" role="img" aria-label="Request verified access to the private index">
+  <rect x="0.75" y="0.75" width="318.5" height="50.5" rx="25" fill="#0B1016" stroke="#4FE0BE" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g transform="translate(30,17)" fill="none" stroke="#4FE0BE" stroke-width="1.7">
+    <rect x="1" y="8" width="16" height="11" rx="2"/>
+    <path d="M4.5 8 V5.5 A4.5 4.5 0 0 1 13.5 5.5 V8"/>
+  </g>
+      <text x="64" y="32" font-family="Cascadia Mono, Consolas, monospace" font-size="10" letter-spacing="2.6" fill="#F2F6FA">REQUEST VERIFIED ACCESS</text>
+  <path d="M282 26 H296 M290 20 L296 26 L290 32" fill="none" stroke="#4FE0BE" stroke-width="2"/>
+</svg>

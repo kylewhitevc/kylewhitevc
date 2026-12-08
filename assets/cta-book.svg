@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="52" viewBox="0 0 240 52" role="img" aria-label="Book a call with Kyle">
+  <rect width="240" height="52" rx="26" fill="#4FE0BE"/>
+  <text x="34" y="32" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.6" fill="#07100D">BOOK A CALL</text>
+  <path d="M196 26 H210 M204 20 L210 26 L204 32" fill="none" stroke="#07100D" stroke-width="2"/>
+</svg>

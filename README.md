@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Kyle White, backing the builders of American industry. Pre-seed and seed in physical AI.">
-  </picture>
+  <img src="assets/hero.svg" width="100%" alt="Kyle White, backing the builders of American industry. Pre-seed and seed in physical AI.">
 </p>
 
 <p align="center">
@@ -14,14 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://kylewhitevc.github.io/rustproof/"><img src="https://img.shields.io/badge/RUSTPROOF%20VENTURES-4FE0BE?style=flat-square&labelColor=0B0D0F" alt="Rustproof Ventures"></a>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/TECHSTARS-2024%20ALL--STAR%20MENTOR-1A2026?style=flat-square&labelColor=0B0D0F" alt="Techstars 2024 All-Star Mentor">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/29-PROFESSIONAL%20CREDENTIALS-1A2026?style=flat-square&labelColor=0B0D0F" alt="29 professional credentials">
+  <sub><a href="https://kylewhitevc.github.io/rustproof/">RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 29 PROFESSIONAL CREDENTIALS</sub>
 </p>
 
-<div align="center">
-  <h3><b>$2B</b>&nbsp;<sub>in&nbsp;acquisitions</sub>&nbsp;·&nbsp;<b>2</b>&nbsp;<sub>exits</sub>&nbsp;·&nbsp;<b>$125M</b>&nbsp;<sub>follow-on&nbsp;raised</sub>&nbsp;·&nbsp;<b>60</b>&nbsp;<sub>investments</sub></h3>
-</div>
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="$2B in acquisitions, 2 exits, $125M follow-on raised, 60 investments">
+</p>
 
 ---
 
@@ -35,7 +29,11 @@
 
 ## Credentials
 
-> Twenty-nine, across five disciplines. Most investors carry none of them.
+> Twenty-nine, across five disciplines. Issued by eleven institutions. Most investors carry none of them.
+
+<p align="center">
+  <img src="assets/issuers.svg" width="100%" alt="Credentials issued by Bank of America, Goldman Sachs, Fidelity International, DLA Piper, IBM, PMI, IIBA, CompTIA, CBRE, NASBA and Carnegie Mellon">
+</p>
 
 | Discipline | Count | What it covers | Issued by |
 |:---|:---:|:---|:---|
@@ -91,7 +89,7 @@ Three white-label builds. Take the design and the code, put your name on it, lau
 | **[The Referral Desk](https://thereferraldesk.com)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
 
 <p align="center">
-  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="https://img.shields.io/badge/PRIVATE%20INDEX-Request%20verified%20access-4FE0BE?style=for-the-badge&labelColor=0B0D0F" alt="Private index, request verified access"></a>
+  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="assets/cta-index.svg" width="320" alt="Request verified access to the private index"></a>
 </p>
 
 ## Speaking
@@ -105,20 +103,8 @@ For founders, LPs, and industrial buyers:
 
 ## Toolbox
 
-<p>
-  <img src="https://img.shields.io/badge/-Python-0B0D0F?style=flat-square" alt="Python">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-JavaScript-0B0D0F?style=flat-square" alt="JavaScript">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-HTML%20%C2%B7%20CSS-0B0D0F?style=flat-square" alt="HTML and CSS">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-Cloudflare%20Workers-0B0D0F?style=flat-square" alt="Cloudflare Workers">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-Cloudflare%20D1-0B0D0F?style=flat-square" alt="Cloudflare D1">
-</p>
-<p>
-  <img src="https://img.shields.io/badge/-Agentic%20systems-4FE0BE?style=flat-square" alt="Agentic systems">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-RAG-4FE0BE?style=flat-square" alt="Retrieval augmented generation">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-Lean%20Six%20Sigma-4FE0BE?style=flat-square" alt="Lean Six Sigma">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-M%26A-4FE0BE?style=flat-square" alt="Mergers and acquisitions">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-Underwriting%20%26%20diligence-4FE0BE?style=flat-square" alt="Underwriting and diligence">
-</p>
+<p><sub><b>Build</b> &nbsp; Python · JavaScript · HTML and CSS · Cloudflare Workers · D1</sub></p>
+<p><sub><b>Diligence</b> &nbsp; Agentic systems · RAG · Lean Six Sigma · M&A · Underwriting</sub></p>
 
 ## Contact
 
@@ -133,7 +119,7 @@ For founders, LPs, and industrial buyers:
 </p>
 
 <p align="center">
-  <a href="https://kylewhitevc.github.io"><img src="https://img.shields.io/badge/BOOK%20KYLE-Calendar-0B0D0F?style=for-the-badge&labelColor=4FE0BE" alt="Book Kyle"></a>
+  <a href="https://kylewhitevc.github.io"><img src="assets/cta-book.svg" width="240" alt="Book a call with Kyle"></a>
 </p>
 
 <p align="center"><sub>Youngstown, Ohio · Rustproof Ventures</sub></p>

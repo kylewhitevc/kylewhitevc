@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#141C25"/>
+      <stop offset="0.55" stop-color="#10171F"/>
+      <stop offset="1" stop-color="#0C1218"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="340" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#ink)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <text x="56" y="58" font-family="Cascadia Mono, Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#93A0AD">CREDENTIALS ISSUED BY</text>
+    <text x="1144" y="58" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#4FE0BE">11 INSTITUTIONS</text>
+    <line x1="56" y1="80" x2="1144" y2="80" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <rect x="56" y="79" width="46" height="2" fill="#4FE0BE"/>
+
+    <g transform="translate(56,117)"><g><path d="M3 21 V14 M9 21 V9 M15 21 V4" stroke="#4FE0BE" stroke-width="2.6" stroke-linecap="square"/></g></g>
+    <text x="96" y="132" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">BANK OF AMERICA</text>
+    <text x="96" y="147" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">INVESTMENT BANKING</text>
+    <g transform="translate(328,117)"><g><rect x="3" y="3" width="20" height="20" fill="none" stroke="#4FE0BE" stroke-width="1.8"/><path d="M3 23 L23 3" stroke="#4FE0BE" stroke-width="1.8"/></g></g>
+    <text x="368" y="132" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">GOLDMAN SACHS</text>
+    <text x="368" y="147" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">OPERATIONS, M&A</text>
+    <g transform="translate(600,117)"><g><circle cx="13" cy="13" r="9.5" fill="none" stroke="#4FE0BE" stroke-width="1.8"/><circle cx="13" cy="13" r="3" fill="#4FE0BE"/></g></g>
+    <text x="640" y="132" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">FIDELITY INTL</text>
+    <text x="640" y="147" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">INVESTMENT MANAGEMENT</text>
+    <g transform="translate(872,117)"><g><path d="M4 22 A9.5 9.5 0 0 1 22 22" fill="none" stroke="#4FE0BE" stroke-width="1.8"/><path d="M13 4 V10" stroke="#4FE0BE" stroke-width="1.8"/></g></g>
+    <text x="912" y="132" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">DLA PIPER</text>
+    <text x="912" y="147" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">M&A FOR AI</text>
+    <g transform="translate(56,191)"><g><rect x="2" y="3" width="22" height="1.3" fill="#4FE0BE"/><rect x="2" y="5.6" width="22" height="1.3" fill="#4FE0BE"/><rect x="2" y="8.2" width="22" height="1.3" fill="#4FE0BE"/><rect x="2" y="10.8" width="22" height="1.3" fill="#4FE0BE"/><rect x="2" y="13.4" width="22" height="1.3" fill="#4FE0BE"/><rect x="2" y="16" width="22" height="1.3" fill="#4FE0BE"/><rect x="2" y="18.6" width="22" height="1.3" fill="#4FE0BE"/><rect x="2" y="21.2" width="22" height="1.3" fill="#4FE0BE"/></g></g>
+    <text x="96" y="206" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">IBM</text>
+    <text x="96" y="221" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">AGENTIC AI, RAG</text>
+    <g transform="translate(328,191)"><g><path d="M13 3 L23 23 H3 Z" fill="none" stroke="#4FE0BE" stroke-width="1.8" stroke-linejoin="round"/></g></g>
+    <text x="368" y="206" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">PMI</text>
+    <text x="368" y="221" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">PROJECT MANAGEMENT</text>
+    <g transform="translate(600,191)"><g><path d="M5 5 L12 13 L5 21 M12 5 L19 13 L12 21" fill="none" stroke="#4FE0BE" stroke-width="1.8" stroke-linejoin="round"/></g></g>
+    <text x="640" y="206" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">IIBA</text>
+    <text x="640" y="221" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">BUSINESS ANALYSIS</text>
+    <g transform="translate(872,191)"><g><path d="M13 3 L22 8 V18 L13 23 L4 18 V8 Z" fill="none" stroke="#4FE0BE" stroke-width="1.8" stroke-linejoin="round"/></g></g>
+    <text x="912" y="206" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">COMPTIA</text>
+    <text x="912" y="221" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">SECURITY</text>
+    <g transform="translate(56,265)"><g><rect x="3" y="3" width="20" height="20" fill="none" stroke="#4FE0BE" stroke-width="1.8"/><rect x="9" y="9" width="8" height="8" fill="none" stroke="#4FE0BE" stroke-width="1.8"/></g></g>
+    <text x="96" y="280" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">CBRE</text>
+    <text x="96" y="295" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">FACILITIES</text>
+    <g transform="translate(328,265)"><g><circle cx="13" cy="13" r="9.5" fill="none" stroke="#4FE0BE" stroke-width="1.8"/><path d="M13 3 V9 M13 17 V23 M3 13 H9 M17 13 H23" stroke="#4FE0BE" stroke-width="1.8"/></g></g>
+    <text x="368" y="280" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">NASBA</text>
+    <text x="368" y="295" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">TREASURY, VENTURES</text>
+    <g transform="translate(600,265)"><g><path d="M4 22 V12 A9 9 0 0 1 22 12 V22" fill="none" stroke="#4FE0BE" stroke-width="1.8"/><path d="M4 22 H22" stroke="#4FE0BE" stroke-width="1.8"/></g></g>
+    <text x="640" y="280" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.4" fill="#F2F6FA">CARNEGIE MELLON</text>
+    <text x="640" y="295" font-family="Cascadia Mono, Consolas, monospace" font-size="7" letter-spacing="1.6" fill="#6E7B88">HONORARY ALUMNUS</text>
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  </g>
+</svg>
