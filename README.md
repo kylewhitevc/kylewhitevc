@@ -123,5 +123,3 @@ For founders, LPs, and industrial buyers:
 </p>
 
 <p align="center"><sub>Youngstown, Ohio · Rustproof Ventures</sub></p>
-
-> **Steel built this valley. Software will keep it.**
