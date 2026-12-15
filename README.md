@@ -122,4 +122,4 @@ For founders, LPs, and industrial buyers:
   <a href="https://kylewhitevc.github.io"><img src="assets/cta-book.svg" width="240" alt="Book a call with Kyle"></a>
 </p>
 
-<p align="center"><sub>Youngstown, Ohio · Rustproof Ventures</sub></p>
+<p align="center"><sub>Rustproof Ventures</sub></p>
