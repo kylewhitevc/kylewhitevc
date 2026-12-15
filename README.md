@@ -86,7 +86,7 @@ Three white-label builds. Take the design and the code, put your name on it, lau
 |:---|:---|:---|
 | **[Garmint](https://garmint.pages.dev)** | A style quiz that turns a minute of taps into a shoppable page, with weekly price checks and 90% of the commission to whoever shares it. | HTML · retailer catalogue |
 | **[Gantry](https://kylewhitevc.github.io/gantry-workwear/)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
-| **[The Referral Desk](https://thereferraldesk.com)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
+| **[The Referral Desk](https://kylewhitevc.github.io/thereferraldesk/)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
 
 <p align="center">
   <a href="https://selected-work-hfbfyk.freebuff.site"><img src="assets/cta-index.svg" width="320" alt="Request verified access to the private index"></a>
