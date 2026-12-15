@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Kyle White, backing the builders of American industry. Pre-seed and seed in physical AI.">
+  <img src="assets/hero.svg?v=2" width="100%" alt="Kyle White, backing the builders of American industry. Pre-seed and seed in physical AI.">
 </p>
 
 <p align="center">
