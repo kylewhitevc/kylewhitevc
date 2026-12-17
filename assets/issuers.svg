@@ -19,44 +19,52 @@
     <rect x="56" y="79" width="46" height="2" fill="#4FE0BE"/>
 
     <g>
-    <g transform="translate(105.875,119.6) scale(1.15)"><path d="M15.194 7.57c.487-.163 1.047-.307 1.534-.451-1.408-.596-3.176-1.227-4.764-1.625-.253.073-1.01.271-1.534.434.541.162 2.328.577 4.764 1.642zm-8.896 6.785c.577.343 1.19.812 1.786 1.209 3.952-3.068 7.85-5.432 12.127-6.767-.596-.307-1.119-.578-1.787-.902-2.562.65-6.947 2.4-12.126 6.46zm-.758-6.46c-2.112.974-4.331 2.31-5.54 3.085.433.199.866.361 1.461.65 2.671-1.805 4.764-2.905 5.594-3.266-.595-.217-1.154-.361-1.515-.47zm8.066.234c-.686-.379-3.068-1.263-4.71-1.642-.487.18-1.173.451-1.642.65.595.162 2.815.758 4.71 1.714.487-.235 1.173-.523 1.642-.722zm-3.374 1.552c-.56-.27-1.173-.523-1.643-.74-1.425.704-3.284 1.769-5.63 3.447.505.27 1.047.595 1.624.92 1.805-1.335 3.627-2.598 5.649-3.627zm1.732 8.825c3.79-3.249 9.113-6.407 12.036-7.544a48.018 48.018 0 00-1.949-1.155c-3.771 1.246-8.174 4.007-12.108 7.129.667.505 1.371 1.028 2.02 1.57zm2.851-.235h-.108l-.18-.27h-.109v.27h-.072v-.596h.27c.055 0 .109 0 .145.036.054.019.072.073.072.127 0 .108-.09.162-.198.162zm-.289-.343c.09 0 .199.018.199-.09 0-.072-.072-.09-.144-.09h-.163v.18zm-.523.036c0-.289.235-.523.541-.523.307 0 .542.234.542.523a.543.543 0 01-.542.542.532.532 0 01-.54-.542m.107 0c0 .235.199.433.451.433a.424.424 0 100-.848c-.27 0-.45.199-.45.415" fill="#4FE0BE"/></g>
-    <text x="210" y="139" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F2F6FA">BANK OF AMERICA</text>
+      <g transform="translate(109.30,120)"><g transform="translate(0.2,-0.66) scale(1.15)"><path d="M15.194 7.57c.487-.163 1.047-.307 1.534-.451-1.408-.596-3.176-1.227-4.764-1.625-.253.073-1.01.271-1.534.434.541.162 2.328.577 4.764 1.642zm-8.896 6.785c.577.343 1.19.812 1.786 1.209 3.952-3.068 7.85-5.432 12.127-6.767-.596-.307-1.119-.578-1.787-.902-2.562.65-6.947 2.4-12.126 6.46zm-.758-6.46c-2.112.974-4.331 2.31-5.54 3.085.433.199.866.361 1.461.65 2.671-1.805 4.764-2.905 5.594-3.266-.595-.217-1.154-.361-1.515-.47zm8.066.234c-.686-.379-3.068-1.263-4.71-1.642-.487.18-1.173.451-1.642.65.595.162 2.815.758 4.71 1.714.487-.235 1.173-.523 1.642-.722zm-3.374 1.552c-.56-.27-1.173-.523-1.643-.74-1.425.704-3.284 1.769-5.63 3.447.505.27 1.047.595 1.624.92 1.805-1.335 3.627-2.598 5.649-3.627zm1.732 8.825c3.79-3.249 9.113-6.407 12.036-7.544a48.018 48.018 0 00-1.949-1.155c-3.771 1.246-8.174 4.007-12.108 7.129.667.505 1.371 1.028 2.02 1.57zm2.851-.235h-.108l-.18-.27h-.109v.27h-.072v-.596h.27c.055 0 .109 0 .145.036.054.019.072.073.072.127 0 .108-.09.162-.198.162zm-.289-.343c.09 0 .199.018.199-.09 0-.072-.072-.09-.144-.09h-.163v.18zm-.523.036c0-.289.235-.523.541-.523.307 0 .542.234.542.523a.543.543 0 01-.542.542.532.532 0 01-.54-.542m.107 0c0 .235.199.433.451.433a.424.424 0 100-.848c-.27 0-.45.199-.45.415" fill="#4FE0BE"/></g></g>
+      <text x="211.0" y="139" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F2F6FA">BANK OF AMERICA</text>
     </g>
     <g>
-    <text x="464" y="139" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="600" letter-spacing="0.3" fill="#F2F6FA">GOLDMAN SACHS</text>
+      <g transform="translate(380.30,120)"><rect x="1" y="1" width="24" height="24" rx="1.5" fill="#4FE0BE" fill-opacity="0.10" stroke="#4FE0BE" stroke-width="1.6"/><path d="M5.8 19.4 L10.6 13.8 L14.6 16.8 L20.2 8.4" fill="none" stroke="#4FE0BE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20.2" cy="8.4" r="1.5" fill="#4FE0BE"/></g>
+      <text x="483.0" y="139" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="600" letter-spacing="0.3" fill="#F2F6FA">GOLDMAN SACHS</text>
     </g>
     <g>
-    <g transform="translate(635.995,121)"><path d="M13 2 L25 24 H1 Z" fill="#4FE0BE" fill-opacity="0.20"/><path d="M13 2 L25 24 H1 Z" fill="none" stroke="#4FE0BE" stroke-width="1.8" stroke-linejoin="round"/><path d="M13 9 L19 21 H7 Z" fill="#4FE0BE" fill-opacity="0.7"/></g>
-    <text x="754" y="139" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#F2F6FA">FIDELITY INTERNATIONAL</text>
+      <g transform="translate(641.15,120)"><g transform="translate(1.125,0.6)"><path d="M13 2 L25 24 H1 Z" fill="#4FE0BE" fill-opacity="0.20"/><path d="M13 2 L25 24 H1 Z" fill="none" stroke="#4FE0BE" stroke-width="1.8" stroke-linejoin="round"/><path d="M13 9 L19 21 H7 Z" fill="#4FE0BE" fill-opacity="0.7"/></g></g>
+      <text x="755.0" y="139" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#F2F6FA">FIDELITY INTERNATIONAL</text>
     </g>
     <g>
-    <text x="1008" y="139" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="300" letter-spacing="3.2" fill="#F2F6FA">DLA PIPER</text>
+      <g transform="translate(943.25,120)"><path d="M21.5 14 V7.2 A4.2 4.2 0 0 0 17.3 3 H8.7 A4.2 4.2 0 0 0 4.5 7.2 V18.8 A4.2 4.2 0 0 0 8.7 23 H19.5" fill="none" stroke="#4FE0BE" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="1027.0" y="139" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="300" letter-spacing="3.2" fill="#F2F6FA">DLA PIPER</text>
     </g>
     <g>
-    <g transform="translate(159.375,195)"><rect x="0" y="0" width="26" height="1.7" fill="#4FE0BE"/><rect x="0" y="3" width="26" height="1.7" fill="#4FE0BE"/><rect x="0" y="6" width="26" height="1.7" fill="#4FE0BE"/><rect x="0" y="9" width="26" height="1.7" fill="#4FE0BE"/><rect x="0" y="12" width="26" height="1.7" fill="#4FE0BE"/><rect x="0" y="15" width="26" height="1.7" fill="#4FE0BE"/><rect x="0" y="18" width="26" height="1.7" fill="#4FE0BE"/><rect x="0" y="21" width="26" height="1.7" fill="#4FE0BE"/></g>
-    <text x="210" y="213" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2" fill="#F2F6FA">IBM</text>
+      <g transform="translate(159.80,194)"><g transform="translate(1,1.63)" fill="#4FE0BE"><rect y="0" width="26" height="1.7"/><rect y="3" width="26" height="1.7"/><rect y="6" width="26" height="1.7"/><rect y="9" width="26" height="1.7"/><rect y="12" width="26" height="1.7"/><rect y="15" width="26" height="1.7"/><rect y="18" width="26" height="1.7"/><rect y="21" width="26" height="1.7"/></g></g>
+      <text x="211.0" y="213" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2" fill="#F2F6FA">IBM</text>
     </g>
     <g>
-    <text x="464" y="213" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#F2F6FA">PROJECT MANAGEMENT INSTITUTE</text>
+      <g transform="translate(350.15,194)"><circle cx="13" cy="13" r="11" fill="#4FE0BE" fill-opacity="0.10" stroke="#4FE0BE" stroke-width="1.6"/><ellipse cx="13" cy="13" rx="4.8" ry="11" fill="none" stroke="#4FE0BE" stroke-width="1.3"/><ellipse cx="13" cy="13" rx="11" ry="4.4" fill="none" stroke="#4FE0BE" stroke-width="1.3"/></g>
+      <text x="483.0" y="213" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#F2F6FA">PROJECT MANAGEMENT INSTITUTE</text>
     </g>
     <g>
-    <text x="736" y="213" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.4" fill="#F2F6FA">IIBA</text>
+      <g transform="translate(700.20,194)"><rect x="2.6" y="6" width="3.4" height="14" rx="1.2" fill="#4FE0BE"/><rect x="8.6" y="6" width="3.4" height="14" rx="1.2" fill="#4FE0BE"/><circle cx="18.8" cy="13" r="4.6" fill="#4FE0BE"/></g>
+      <text x="755.0" y="213" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.4" fill="#F2F6FA">IIBA</text>
     </g>
     <g>
-    <text x="1008" y="213" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.1" fill="#F2F6FA">CompTIA</text>
+      <g transform="translate(959.40,194)"><path d="M13 2.2 L22.4 7.6 V18.4 L13 23.8 L3.6 18.4 V7.6 Z" fill="#4FE0BE" fill-opacity="0.12" stroke="#4FE0BE" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.8 13.1 L11.9 16.2 L17.6 9.7" fill="none" stroke="#4FE0BE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="1027.0" y="213" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.1" fill="#F2F6FA">CompTIA</text>
     </g>
     <g>
-    <text x="192" y="287" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.1" fill="#F2F6FA">CBRE</text>
+      <g transform="translate(150.10,268)"><rect x="2" y="12.5" width="5.2" height="11" rx="1" fill="#4FE0BE" fill-opacity="0.5"/><rect x="10.4" y="4" width="5.2" height="19.5" rx="1" fill="#4FE0BE" fill-opacity="0.9"/><rect x="18.8" y="8.5" width="5.2" height="15" rx="1" fill="#4FE0BE" fill-opacity="0.7"/></g>
+      <text x="211.0" y="287" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.1" fill="#F2F6FA">CBRE</text>
     </g>
     <g>
-    <text x="464" y="287" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="2.8" fill="#F2F6FA">NASBA</text>
+      <g transform="translate(419.20,268)"><g fill="none" stroke="#4FE0BE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><line x1="13" y1="4" x2="13" y2="22.5"/><line x1="8.5" y1="22.5" x2="17.5" y2="22.5"/><line x1="4" y1="8" x2="22" y2="8"/><path d="M4 8 L1.5 14.5 M4 8 L6.5 14.5"/><path d="M1 14.5 Q4 18.5 7 14.5 Z" fill="#4FE0BE" fill-opacity="0.22"/><path d="M22 8 L19.5 14.5 M22 8 L24.5 14.5"/><path d="M19 14.5 Q22 18.5 25 14.5 Z" fill="#4FE0BE" fill-opacity="0.22"/></g><circle cx="13" cy="4" r="1.7" fill="#4FE0BE"/></g>
+      <text x="483.0" y="287" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="2.8" fill="#F2F6FA">NASBA</text>
     </g>
     <g>
-    <g transform="translate(651.475,269)"><rect width="26" height="26" fill="#1B2530"/><g fill="#4FE0BE"><rect x="5" width="3.4" height="26" fill-opacity="0.62"/><rect x="17" width="3.4" height="26" fill-opacity="0.38"/><rect y="5" width="26" height="3.4" fill-opacity="0.62"/><rect y="17" width="26" height="3.4" fill-opacity="0.38"/></g><rect x="0.5" y="0.5" width="25" height="25" fill="none" stroke="#4FE0BE" stroke-opacity="0.45"/></g>
-    <text x="754" y="287" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="500" letter-spacing="0.5" fill="#F2F6FA">CARNEGIE MELLON</text>
+      <g transform="translate(647.75,268)"><g transform="translate(1,0)"><rect width="26" height="26" fill="#1B2530"/><g fill="#4FE0BE"><rect x="5" width="3.4" height="26" fill-opacity="0.62"/><rect x="17" width="3.4" height="26" fill-opacity="0.38"/><rect y="5" width="26" height="3.4" fill-opacity="0.62"/><rect y="17" width="26" height="3.4" fill-opacity="0.38"/></g><rect x="0.5" y="0.5" width="25" height="25" fill="none" stroke="#4FE0BE" stroke-opacity="0.45"/></g></g>
+      <text x="755.0" y="287" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="500" letter-spacing="0.5" fill="#F2F6FA">CARNEGIE MELLON</text>
     </g>
     <g>
-    <text x="1008" y="287" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" letter-spacing="1.9" fill="#F2F6FA"><tspan font-weight="700">VAIL</tspan> <tspan font-weight="400">RESORTS</tspan></text>
+      <g transform="translate(930.05,268)"><path d="M1 22.5 L8 9 L13 16 L18 6.5 L25 22.5 Z" fill="#4FE0BE" fill-opacity="0.18" stroke="#4FE0BE" stroke-width="1.7" stroke-linejoin="round"/><path d="M15.3 12 L17.9 14.8 L20.4 11.8" fill="none" stroke="#4FE0BE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="1027.0" y="287" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" letter-spacing="1.9" fill="#F2F6FA"><tspan font-weight="700">VAIL</tspan> <tspan font-weight="400">RESORTS</tspan></text>
     </g>
     <rect x="0.5" y="0.5" width="1199" height="299" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
   </g>
