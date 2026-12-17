@@ -14,7 +14,7 @@
     <rect width="1200" height="300" fill="url(#ink)"/>
     <rect width="1200" height="300" fill="url(#grid)"/>
     <text x="56" y="58" font-family="Cascadia Mono, Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#93A0AD">CREDENTIALS ISSUED BY</text>
-    <text x="1144" y="58" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#4FE0BE">11 INSTITUTIONS</text>
+    <text x="1144" y="58" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#4FE0BE">12 INSTITUTIONS</text>
     <line x1="56" y1="80" x2="1144" y2="80" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
     <rect x="56" y="79" width="46" height="2" fill="#4FE0BE"/>
 
@@ -54,6 +54,9 @@
     <g>
     <g transform="translate(651.475,269)"><rect width="26" height="26" fill="#1B2530"/><g fill="#4FE0BE"><rect x="5" width="3.4" height="26" fill-opacity="0.62"/><rect x="17" width="3.4" height="26" fill-opacity="0.38"/><rect y="5" width="26" height="3.4" fill-opacity="0.62"/><rect y="17" width="26" height="3.4" fill-opacity="0.38"/></g><rect x="0.5" y="0.5" width="25" height="25" fill="none" stroke="#4FE0BE" stroke-opacity="0.45"/></g>
     <text x="754" y="287" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="500" letter-spacing="0.5" fill="#F2F6FA">CARNEGIE MELLON</text>
+    </g>
+    <g>
+    <text x="1008" y="287" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', Helvetica Neue, Arial, sans-serif" font-size="15" letter-spacing="1.9" fill="#F2F6FA"><tspan font-weight="700">VAIL</tspan> <tspan font-weight="400">RESORTS</tspan></text>
     </g>
     <rect x="0.5" y="0.5" width="1199" height="299" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
   </g>
