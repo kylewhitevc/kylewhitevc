@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://kylewhitevc.github.io/rustproof/">RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 29 PROFESSIONAL CREDENTIALS</sub>
+  <sub><a href="https://kylewhitevc.github.io/rustproof/">RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 31 PROFESSIONAL CREDENTIALS</sub>
 </p>
 
 <p align="center">
@@ -29,22 +29,22 @@
 
 ## Credentials
 
-> Twenty-nine, across five disciplines. Issued by eleven institutions. Most investors carry none of them.
+> Thirty-one, across five disciplines. Issued by twelve institutions. Most investors carry none of them.
 
 <p align="center">
-  <img src="assets/issuers.svg" width="100%" alt="Credentials issued by Bank of America, Goldman Sachs, Fidelity International, DLA Piper, IBM, PMI, IIBA, CompTIA, CBRE, NASBA and Carnegie Mellon">
+  <img src="assets/issuers.svg" width="100%" alt="Credentials issued by Bank of America, Goldman Sachs, Fidelity International, DLA Piper, IBM, PMI, IIBA, CompTIA, CBRE, NASBA, Carnegie Mellon and Vail Resorts">
 </p>
 
 | Discipline | Count | What it covers | Issued by |
 |:---|:---:|:---|:---|
 | **Capital markets & M&A** | 5 | Investment banking M&A, private UHNW banking, investment management, M&A for AI innovation, treasury foundations | Bank of America · Goldman Sachs · Fidelity International · DLA Piper · NASBA |
 | **AI & agents** | 5 | Agentic AI, multiagent systems, retrieval-augmented generation, AI ethics | IBM · PMI |
-| **Operations & process** | 6 | Lean Six Sigma Master Black Belt, Green Belt, process modeling, operational leadership, Industry 4.0 | PMI · Goldman Sachs |
+| **Operations & process** | 8 | Lean Six Sigma Master Black Belt, Green Belt, process modeling, operational leadership, change leadership, Industry 4.0 | PMI · Goldman Sachs · Vail Resorts |
 | **Analysis & strategy** | 6 | Predictive analytics and data mining, business analysis, digital strategy, negotiation, strategic partnerships | IIBA · PMI |
 | **Security, risk & ventures** | 7 | Ethical hacking, security metrics, SMB cybersecurity, crisis communication, entrepreneurship, facilities management | CompTIA · IIBA · PMI · CBRE · NASBA · Carnegie Mellon |
 
 <details>
-<summary><b>All 29, with issuers</b></summary>
+<summary><b>All 31, with issuers</b></summary>
 
 1. **Honorary Alumnus**, U.S.–China Innovation and Entrepreneurship Association, Carnegie Mellon University
 2. **Operational Leadership**, Goldman Sachs
@@ -75,6 +75,8 @@
 27. **Digital Strategy**, Project Management Institute
 28. **Entrepreneurship Foundations**, National Association of State Boards of Accountancy
 29. **Negotiation Foundations**, Project Management Institute
+30. **Leadership Essentials**, Vail Resorts
+31. **Champion Change**, Vail Resorts
 
 </details>
 
