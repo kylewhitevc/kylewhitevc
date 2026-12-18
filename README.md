@@ -82,16 +82,24 @@
 
 ## Selected work
 
-Three white-label builds. Take the design and the code, put your name on it, launch. The full breakdown of each is behind a verified gate.
-
-| Build | What it is | Built with |
-|:---|:---|:---|
-| **[Garmint](https://garmint.pages.dev)** | A style quiz that turns a minute of taps into a shoppable page, with weekly price checks and 90% of the commission to whoever shares it. | HTML · retailer catalog |
-| **[Gantry](https://kylewhitevc.github.io/gantry-workwear/)** | American-made workwear and leather, built to be repaired. | HTML · CSS |
-| **[The Referral Desk](https://kylewhitevc.github.io/thereferraldesk/)** | Eight finance-app referral programs, their terms read and ranked side by side. | HTML |
+Six builds. Three are live and white-label ready: take the design and the code, put your name on it, launch. Three are private previews. The full breakdown of each build sits behind a verified gate.
 
 <p align="center">
-  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="assets/cta-index.svg" width="320" alt="Request verified access to the private index"></a>
+  <img src="assets/work-live.svg" width="100%" alt="Live builds: Garmint, a style quiz that becomes a shoppable page; Gantry, American-made workwear built to be repaired; The Referral Desk, eight finance-app referral programs read and ranked.">
+</p>
+
+<p align="center">
+  <img src="assets/work-private.svg" width="100%" alt="Private previews: CRANE, remote claw rigs that gather robot training data; GRIDWORKS, luxury houses built by machine; IRONROOT, automated farm capital with a property analyzer. Also in private development: Lazarus Labs and LUCE.">
+</p>
+
+<p align="center">
+  <a href="https://garmint.pages.dev"><b>Garmint</b></a> &nbsp;·&nbsp;
+  <a href="https://kylewhitevc.github.io/gantry-workwear/"><b>Gantry</b></a> &nbsp;·&nbsp;
+  <a href="https://kylewhitevc.github.io/thereferraldesk/"><b>The Referral Desk</b></a>
+</p>
+
+<p align="center">
+  <a href="https://selected-work-hfbfyk.freebuff.site"><img src="assets/cta-index.svg" width="320" alt="Request verified access to the private builds and index"></a>
 </p>
 
 ## Speaking
