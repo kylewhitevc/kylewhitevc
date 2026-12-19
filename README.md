@@ -82,20 +82,30 @@
 
 ## Selected work
 
-Six builds. Three are live and white-label ready: take the design and the code, put your name on it, launch. Three are private previews. The full breakdown of each build sits behind a verified gate.
+Seven builds. Six are live: three are white-label ready, so take the design and the code, put your name on it, launch. Three take on harder problems. One is a private preview. Ask through the verified gate for the source and the full breakdown.
 
 <p align="center">
-  <img src="assets/work-live.svg" width="100%" alt="Live builds: Garmint, a style quiz that becomes a shoppable page; Gantry, American-made workwear built to be repaired; The Referral Desk, eight finance-app referral programs read and ranked.">
+  <img src="assets/work-live.svg" width="100%" alt="Live white-label builds: Garmint, a style quiz that becomes a shoppable page; Gantry, American-made workwear built to be repaired; The Referral Desk, eight finance-app referral programs read and ranked.">
 </p>
 
 <p align="center">
-  <img src="assets/work-private.svg" width="100%" alt="Private previews: CRANE, remote claw rigs that gather robot training data; GRIDWORKS, luxury houses built by machine; IRONROOT, automated farm capital with a property analyzer. Also in private development: Lazarus Labs and LUCE.">
+  <img src="assets/work-deep.svg" width="100%" alt="Live deeper builds: CRANE, remote claw rigs that gather robot training data; GRIDWORKS, luxury houses built by machine in eight designs; IRONROOT, automated farm capital with a ten-state model and a property analyzer.">
+</p>
+
+<p align="center">
+  <img src="assets/work-private.svg" width="100%" alt="Private preview: OPENFRAME, your own house plan read in the browser and priced at factory cost plus one flat 5% fee. Also in private development: belts from revived patents and made-to-order diamond rings.">
 </p>
 
 <p align="center">
   <a href="https://garmint.pages.dev"><b>Garmint</b></a> &nbsp;·&nbsp;
   <a href="https://kylewhitevc.github.io/gantry-workwear/"><b>Gantry</b></a> &nbsp;·&nbsp;
   <a href="https://kylewhitevc.github.io/thereferraldesk/"><b>The Referral Desk</b></a>
+</p>
+
+<p align="center">
+  <a href="https://kylewhitevc.github.io/crane/"><b>CRANE</b></a> &nbsp;·&nbsp;
+  <a href="https://kylewhitevc.github.io/gridworks/"><b>GRIDWORKS</b></a> &nbsp;·&nbsp;
+  <a href="https://ironroot-farm-capital.pages.dev/"><b>IRONROOT</b></a>
 </p>
 
 <p align="center">
