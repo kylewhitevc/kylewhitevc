@@ -31,6 +31,10 @@
   <img src="assets/press.svg" width="100%" alt="Press coverage for Jointer.io, 2018 to 2020: Cointelegraph, VentureBeat, Business Insider, Yahoo Finance, MarketWatch, Entrepreneur and Computerworld.">
 </p>
 
+<p align="center">
+  <img src="assets/press-2.svg" width="100%" alt="More press coverage for Jointer.io, 2018 to 2020: Fox, Bitcoin Magazine, Chicago Tribune, Crain's, Boston Herald, Pittsburgh Post-Gazette, USA Today and Financial Times.">
+</p>
+
 ## Credentials
 
 > Thirty-one, across five disciplines. Issued by twelve institutions. Most investors carry none of them.
