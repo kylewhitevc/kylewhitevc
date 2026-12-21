@@ -16,7 +16,7 @@
 <rect width="1200" height="260" fill="url(#a)"/>
 <rect width="1200" height="260" fill="url(#b)"/>
 <text x="56" y="58" font-family="Cascadia Mono, Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#93A0AD">IN THE PRESS</text>
-<text x="1144" y="58" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#4FE0BE">JOINTER.IO · 8 OUTLETS · 2018 to 2020</text>
+<text x="1144" y="58" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="9" letter-spacing="3.4" fill="#4FE0BE">JOINTER.IO · 8 OUTLETS</text>
 <line x1="56" y1="80" x2="1144" y2="80" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
 <rect x="56" y="79" width="46" height="2" fill="#4FE0BE"/>
 <g fill="#F2F6FA">
