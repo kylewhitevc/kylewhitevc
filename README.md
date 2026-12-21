@@ -27,6 +27,10 @@
 - **Techstars 2024 All-Star Mentor** · **Top 10 Emerging VC** · **Featured investor**, Venture Forum 2026.
 - **Leads investor relations** at CoreNest Capital.
 
+<p align="center">
+  <img src="assets/press.svg" width="100%" alt="Press coverage for Jointer.io, 2018 to 2020: Cointelegraph, VentureBeat, Business Insider, Yahoo Finance, MarketWatch, Entrepreneur and Computerworld.">
+</p>
+
 ## Credentials
 
 > Thirty-one, across five disciplines. Issued by twelve institutions. Most investors carry none of them.
