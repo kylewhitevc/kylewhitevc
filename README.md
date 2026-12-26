@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://kylewhitevc.github.io/rustproof/">RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 31 PROFESSIONAL CREDENTIALS</sub>
+  <sub><a href="https://kylewhitevc.github.io/rustproof/">RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 35 PROFESSIONAL CREDENTIALS</sub>
 </p>
 
 <p align="center">
@@ -37,22 +37,22 @@
 
 ## Credentials
 
-> Thirty-one, across five disciplines. Issued by twelve institutions. Most investors carry none of them.
+> Thirty-five, across five disciplines. Issued by sixteen institutions. Most investors carry none of them.
 
 <p align="center">
-  <img src="assets/issuers.svg" width="100%" alt="Credentials issued by Bank of America, Goldman Sachs, Fidelity International, DLA Piper, IBM, PMI, IIBA, CompTIA, CBRE, NASBA, Carnegie Mellon and Vail Resorts">
+  <img src="assets/issuers.svg" width="100%" alt="Credentials issued by Bank of America, Goldman Sachs, Fidelity International, DLA Piper, IBM, PMI, IIBA, CompTIA, CBRE, NASBA, Carnegie Mellon, Vail Resorts, Palo Alto Networks, LinkedIn, GitHub and Hootsuite">
 </p>
 
 | Discipline | Count | What it covers | Issued by |
 |:---|:---:|:---|:---|
 | **Capital markets & M&A** | 5 | Investment banking M&A, private UHNW banking, investment management, M&A for AI innovation, treasury foundations | Bank of America · Goldman Sachs · Fidelity International · DLA Piper · NASBA |
-| **AI & agents** | 5 | Agentic AI, multiagent systems, retrieval-augmented generation, AI ethics | IBM · PMI |
-| **Operations & process** | 8 | Lean Six Sigma Master Black Belt, Green Belt, process modeling, operational leadership, change leadership, Industry 4.0 | PMI · Goldman Sachs · Vail Resorts |
-| **Analysis & strategy** | 6 | Predictive analytics and data mining, business analysis, digital strategy, negotiation, strategic partnerships | IIBA · PMI |
-| **Security, risk & ventures** | 7 | Ethical hacking, security metrics, SMB cybersecurity, crisis communication, entrepreneurship, facilities management | CompTIA · IIBA · PMI · CBRE · NASBA · Carnegie Mellon |
+| **AI & agents** | 6 | Agentic AI, multiagent systems, retrieval-augmented generation, AI ethics, GitHub Copilot | IBM · PMI · GitHub |
+| **Operations & process** | 9 | Lean Six Sigma Master Black Belt, Green Belt, process modeling, operational leadership, change leadership, Industry 4.0, startup validation | PMI · Goldman Sachs · Vail Resorts · LinkedIn |
+| **Analysis & strategy** | 7 | Predictive analytics and data mining, business analysis, digital strategy, negotiation, strategic partnerships, social media strategy | IIBA · PMI · Hootsuite |
+| **Security, risk & ventures** | 8 | Ethical hacking, security metrics, SMB cybersecurity, crisis communication, entrepreneurship, facilities management, cybersecurity fundamentals | CompTIA · IIBA · PMI · CBRE · NASBA · Carnegie Mellon · Palo Alto Networks |
 
 <details>
-<summary><b>All 31, with issuers</b></summary>
+<summary><b>All 35, with issuers</b></summary>
 
 1. **Honorary Alumnus**, U.S.–China Innovation and Entrepreneurship Association, Carnegie Mellon University
 2. **Operational Leadership**, Goldman Sachs
@@ -85,6 +85,10 @@
 29. **Negotiation Foundations**, Project Management Institute
 30. **Leadership Essentials**, Vail Resorts
 31. **Champion Change**, Vail Resorts
+32. **Cybersecurity Fundamentals**, Palo Alto Networks
+33. **Validating Your Startup Idea**, LinkedIn
+34. **Practical GitHub Copilot**, GitHub
+35. **Hootsuite Certified Professional**, Hootsuite
 
 </details>
 
