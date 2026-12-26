@@ -48,8 +48,8 @@
 | **Capital markets & M&A** | 5 | Investment banking M&A, private UHNW banking, investment management, M&A for AI innovation, treasury foundations | Bank of America · Goldman Sachs · Fidelity International · DLA Piper · NASBA |
 | **AI & agents** | 6 | Agentic AI, multiagent systems, retrieval-augmented generation, AI ethics, GitHub Copilot | IBM · PMI · GitHub |
 | **Operations & process** | 9 | Lean Six Sigma Master Black Belt, Green Belt, process modeling, operational leadership, change leadership, Industry 4.0, startup validation | PMI · Goldman Sachs · Vail Resorts · LinkedIn |
-| **Analysis & strategy** | 7 | Predictive analytics and data mining, business analysis, digital strategy, negotiation, strategic partnerships, social media strategy | IIBA · PMI · Hootsuite |
-| **Security, risk & ventures** | 8 | Ethical hacking, security metrics, SMB cybersecurity, crisis communication, entrepreneurship, facilities management, cybersecurity fundamentals | CompTIA · IIBA · PMI · CBRE · NASBA · Carnegie Mellon · Palo Alto Networks |
+| **Analysis & strategy** | 8 | Predictive analytics and data mining, business analysis, digital strategy, negotiation, strategic partnerships, social media strategy, honorary alumnus | IIBA · PMI · Hootsuite · Carnegie Mellon |
+| **Security, risk & ventures** | 7 | Ethical hacking, security metrics, SMB cybersecurity, crisis communication, entrepreneurship, facilities management, cybersecurity fundamentals | CompTIA · IIBA · PMI · CBRE · NASBA · Palo Alto Networks |
 
 <details>
 <summary><b>All 35, with issuers</b></summary>
