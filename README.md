@@ -109,7 +109,7 @@ Eight builds. Seven are live: three are white-label ready, so take the design an
 </p>
 
 <p align="center">
-  <a href="https://oriel-atelier-auxjmo.freebuff.site"><img src="assets/oriel-teaser.svg" width="100%" alt="ORIEL Atelier: seven hand-wound watches. Watch art, built in-house. View the collection."></a>
+  <a href="https://oriel-atelier-auxjmo.freebuff.site"><img src="assets/oriel-teaser.svg" width="100%" alt="ORIEL Atelier: hand-wound watches. Watch art, built in-house. View the collection."></a>
 </p>
 
 <p align="center">
