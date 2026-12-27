@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <sub>RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 35 PROFESSIONAL CREDENTIALS</sub>
+  <sub><a href="https://kylewhitevc.github.io/rustproof/">RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 35 PROFESSIONAL CREDENTIALS</sub>
 </p>
 
 <p align="center">
@@ -94,7 +94,7 @@
 
 ## Selected work
 
-Eight builds. Seven are live: three are white-label ready, so take the design and the code, put your name on it, launch. Three take on harder problems. One is a private preview. One is a concept watch house with a live storefront. No watch has been built yet. Ask through the verified gate for the source and the full breakdown.
+Eight builds. Seven are live: three are white-label ready, so take the design and the code, put your name on it, launch. Three take on harder problems. One is a private preview. One is a concept watch house with a live storefront. Ask through the verified gate for the source and the full breakdown.
 
 <p align="center">
   <img src="assets/work-live.svg" width="100%" alt="Live white-label builds: Garmint, a style quiz that becomes a shoppable page; Gantry, American-made workwear built to be repaired; The Referral Desk, eight finance-app referral programs read and ranked.">
@@ -109,7 +109,7 @@ Eight builds. Seven are live: three are white-label ready, so take the design an
 </p>
 
 <p align="center">
-  <a href="https://oriel-atelier-auxjmo.freebuff.site"><img src="assets/oriel-teaser.svg" width="100%" alt="ORIEL Atelier: hand-wound watches. Watch art, built in-house. View the collection."></a>
+  <a href="https://oriel-atelier-auxjmo.freebuff.site"><img src="assets/oriel-teaser.svg" width="100%" alt="ORIEL Atelier, a concept watch house: hand-wound watches. Watch art, built in-house. View the collection."></a>
 </p>
 
 <p align="center">
