@@ -94,14 +94,14 @@
 
 ## Selected work
 
-Eight builds. Seven are live: three are white-label ready, so take the design and the code, put your name on it, launch. Three take on harder problems. One is a private preview. One is a concept watch house: seven watches, a live storefront, no watch built yet. Ask through the verified gate for the source and the full breakdown.
+Eight builds. Seven are live: three are white-label ready, so take the design and the code, put your name on it, launch. Three take on harder problems. One is a private preview. One is a concept watch house with a live storefront. No watch has been built yet. Ask through the verified gate for the source and the full breakdown.
 
 <p align="center">
   <img src="assets/work-live.svg" width="100%" alt="Live white-label builds: Garmint, a style quiz that becomes a shoppable page; Gantry, American-made workwear built to be repaired; The Referral Desk, eight finance-app referral programs read and ranked.">
 </p>
 
 <p align="center">
-  <img src="assets/work-deep.svg" width="100%" alt="Live deeper builds: CRANE, remote claw rigs that gather robot training data; GRIDWORKS, luxury houses built by machine in eight designs; IRONROOT, automated farm capital with a ten-state model and a property analyzer.">
+  <img src="assets/work-deep.svg" width="100%" alt="Live deeper builds: CRANE, remote claw rigs that gather robot training data; GRIDWORKS, luxury houses built by machine, drawn for the place and configured to order; IRONROOT, automated farm capital with a ten-state model and a property analyzer.">
 </p>
 
 <p align="center">
