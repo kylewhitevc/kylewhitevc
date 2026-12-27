@@ -6,7 +6,6 @@
   <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp;
   <a href="#credentials"><b>Credentials</b></a> &nbsp;·&nbsp;
   <a href="#selected-work"><b>Work</b></a> &nbsp;·&nbsp;
-  <a href="#in-the-workshop"><b>Workshop</b></a> &nbsp;·&nbsp;
   <a href="#contact"><b>Contact</b></a>
 </p>
 
@@ -95,7 +94,7 @@
 
 ## Selected work
 
-Seven builds. Six are live: three are white-label ready, so take the design and the code, put your name on it, launch. Three take on harder problems. One is a private preview. Ask through the verified gate for the source and the full breakdown.
+Eight builds. Seven are live: three are white-label ready, so take the design and the code, put your name on it, launch. Three take on harder problems. One is a private preview. One is a concept watch house: seven watches, a live storefront, no watch built yet. Ask through the verified gate for the source and the full breakdown.
 
 <p align="center">
   <img src="assets/work-live.svg" width="100%" alt="Live white-label builds: Garmint, a style quiz that becomes a shoppable page; Gantry, American-made workwear built to be repaired; The Referral Desk, eight finance-app referral programs read and ranked.">
@@ -107,6 +106,10 @@ Seven builds. Six are live: three are white-label ready, so take the design and 
 
 <p align="center">
   <img src="assets/work-private.svg" width="100%" alt="Private preview: OPENFRAME, your own house plan read in the browser and priced at factory cost plus one flat 5% fee. Also in private development: belts from revived patents and made-to-order diamond rings.">
+</p>
+
+<p align="center">
+  <a href="https://oriel-atelier-auxjmo.freebuff.site"><img src="assets/oriel-teaser.svg" width="100%" alt="ORIEL Atelier: seven hand-wound watches. Watch art, built in-house. View the collection."></a>
 </p>
 
 <p align="center">
