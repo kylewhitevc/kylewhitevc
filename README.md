@@ -6,6 +6,7 @@
   <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp;
   <a href="#credentials"><b>Credentials</b></a> &nbsp;·&nbsp;
   <a href="#selected-work"><b>Work</b></a> &nbsp;·&nbsp;
+  <a href="#in-the-workshop"><b>Workshop</b></a> &nbsp;·&nbsp;
   <a href="#contact"><b>Contact</b></a>
 </p>
 
@@ -18,6 +19,12 @@
 </p>
 
 ---
+
+## In the workshop
+
+<p align="center">
+  <a href="https://oriel-atelier-auxjmo.freebuff.site"><img src="assets/oriel-teaser.svg" width="100%" alt="ORIEL Atelier: seven hand-wound watches. Watch art, built in-house. View the collection."></a>
+</p>
 
 ## Track record
 
