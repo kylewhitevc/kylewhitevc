@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://kylewhitevc.github.io/rustproof/">RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 35 PROFESSIONAL CREDENTIALS</sub>
+  <sub>RUSTPROOF VENTURES</a> &nbsp;·&nbsp; TECHSTARS 2024 ALL-STAR MENTOR &nbsp;·&nbsp; 35 PROFESSIONAL CREDENTIALS</sub>
 </p>
 
 <p align="center">
