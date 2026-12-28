@@ -37,7 +37,7 @@
 
 ## Credentials
 
-> Thirty-five, across five disciplines. Issued by sixteen institutions. Most investors carry none of them.
+> Thirty-five, across five disciplines. Issued by sixteen institutions. Knowledge in what works.
 
 <p align="center">
   <img src="assets/issuers.svg" width="100%" alt="Credentials issued by Bank of America, Goldman Sachs, Fidelity International, DLA Piper, IBM, PMI, IIBA, CompTIA, CBRE, NASBA, Carnegie Mellon, Vail Resorts, Palo Alto Networks, LinkedIn, GitHub and Hootsuite">
