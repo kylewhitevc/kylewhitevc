@@ -35,7 +35,7 @@ jobs:
            ("Cloudflare token",re.compile("CLOUDFLARE_API_"+"TOKEN\\s*[:=]\\s*[\"']?[A-Za-z0-9_-]{30,}"))]
           N="".join(["pass","word"])+"|passwd|pwd|secret|api[_-]?key|apikey|access[_-]?token|auth[_-]?token|client[_-]?secret|private[_-]?key"
           A=re.compile(r"(?i)\b(?:"+N+r")\b[\"']?\s*[:=]\s*[\"']([^\"'\s]{12,})[\"']")
-          PH=("${{","${","{{","}}","os.environ","getenv","process.env","import.meta.env","your_","example","placeholder","changeme","change-me","redacted","xxxx","***","<",">","...","secret.","secrets.","not-set","unset","dummy","sample")
+          PH=("$"+"{{","${","{{","}}","os.environ","getenv","process.env","import.meta.env","your_","example","placeholder","changeme","change-me","redacted","xxxx","***","<",">","...","secret.","secrets.","not-set","unset","dummy","sample")
           SK={"required","optional","string","true","false","null","none"}
           GE=(".py",".js",".mjs",".ts",".json",".yml",".yaml",".toml",".ini",".cfg",".conf",".env",".sh",".bash",".html",".htm",".md",".txt",".rs",".go",".rb",".php",".java")
           BN={".env","id_rsa","id_dsa","id_ecdsa","id_ed25519",".npmrc",".pypirc",".netrc","credentials.json","service-account.json","secrets.json"}
